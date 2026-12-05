@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="90"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/activity_horizontal_margin"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="40"
+                        android:text="New Branch" />
+
+                    <EditText
+                        android:id="@+id/etxt_cb_new_branch"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="60"
+                        android:background="@drawable/etxt_shape"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="4"
+                        android:paddingLeft="16px" />
+
+                    <!--            <Spinner
+                                    android:id="@+id/spinner_change_branch"
+                                    android:layout_width="150dp"
+                                    android:layout_height="40dp"
+                                    android:layout_marginLeft="20dp"
+                                    android:background="@drawable/aaaa"
+                                    android:drawSelectorOnTop="false" />-->
+
+                    <Button
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="20"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:background="@drawable/border_layout"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+
+                    <Button
+                        android:id="@+id/btn_cb_dockets_count_delete"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="10"
+                        android:background="@drawable/button_layout"
+                        android:text="-"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="90"
+                        android:gravity="center"
+                        android:text="Enter Dockets to change"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/btn_cb_dockets_count_ok"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="10"
+                        android:background="@drawable/button_layout"
+                        android:text="+" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="40"
+                        android:text="No of Dockets"
+                        android:visibility="gone" />
+
+                    <EditText
+                        android:id="@+id/etxt_cb_docket_to_change"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="40"
+                        android:background="@drawable/etxt_shape"
+                        android:digits="0123456789."
+                        android:inputType="number"
+                        android:maxLength="12"
+                        android:paddingLeft="16px" />
+
+                    <!--            <Button
+                                    android:id="@+id/btn_cb_dockets_count_ok"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="15"
+                                    android:background="@drawable/button_layout"
+                                    android:text="+"
+                                    android:textSize="28sp"
+                                    android:visibility="visible"/>-->
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layout_cb_dockets_to_change"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:orientation="vertical">
+
+                    <!--            <TextView
+                                    android:id="@+id/txt_cb_docket_count"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="50"
+                                    android:text="No of Dockets" />
+
+                                <EditText
+                                    android:id="@+id/etxt_cb_dockets"
+                                    android:layout_width="0dp"
+                                    android:layout_height="40dp"
+                                    android:layout_weight="50"
+                                    android:background="@drawable/etxt_shape"
+                                    android:digits="0123456789." />-->
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/activity_horizontal_margin"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_cb_view"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="45"
+                        android:background="@drawable/button_layout"
+                        android:text="VIEW"
+                        android:textColor="@color/white"
+                        android:textSize="16sp" />
+
+                    <Button
+                        android:id="@+id/btn_cb_reset"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="45"
+                        android:background="@drawable/button_layout"
+                        android:text="RESET"
+                        android:textColor="@color/white"
+                        android:textSize="16sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <include layout="@layout/footer_layout" />
+
+    </LinearLayout>
+</LinearLayout>
+

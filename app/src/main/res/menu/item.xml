@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?> 
+ <menu xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:id="@+id/map" 
+      android:title="@string/map" 
+      android:icon="@drawable/gmap" 
+      android:showAsAction="ifRoom|withText" /> 
+  
+  
+  <item
+        android:id="@+id/phone1"
+        android:title="@string/map"
+        android:icon="@drawable/gmap"
+        android:showAsAction="ifRoom|withText"
+    />
+  
+  <item
+        android:id="@+id/homeback"
+        android:orderInCategory="100"
+        android:title="@string/home"
+       />
+
+  </menu>

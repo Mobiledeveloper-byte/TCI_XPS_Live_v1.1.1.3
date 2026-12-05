@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="@string/login"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Login Form -->
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/textView2"
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/lllogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:padding="10dip">
+                <!--  Email Label -->
+                <TextView
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/uname"
+                    android:textColor="#372c24"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/edit_name_ver101"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dip"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/enterBaName"
+                    android:inputType="text"
+                    android:paddingLeft="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0B2161" />
+
+                <TextView
+                    android:id="@+id/tv_title_ba_assistant_name"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/yourName"
+                    android:textColor="#372c24"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/et_your_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dip"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/enterYourName"
+                    android:inputType="text"
+                    android:paddingLeft="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0B2161" />
+
+                <!-- Branch COde -->
+                <TextView
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ubr"
+                    android:textColor="#372c24"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/edit_branchentercode_ver102"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dip"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/br_hint102"
+                    android:inputType="text"
+                    android:maxLength="8"
+                    android:paddingLeft="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0B2161" />
+                <!--  Password Label -->
+                <TextView
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/upass"
+                    android:textColor="#372c24"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/edit_pass_ver102"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dip"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/uname_hint1"
+                    android:inputType="textPassword"
+                    android:paddingLeft="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0B2161" />
+                <!-- Login button -->
+
+                <!-- Link to Registration Screen -->
+                <CheckBox
+                    android:id="@+id/checkbox_pass"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Show Password" />
+
+                <LinearLayout
+                    android:id="@+id/layout_server_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/activity_horizontal_margin"
+                    android:orientation="horizontal">
+
+                    <RadioGroup
+                        android:id="@+id/rgrp_primary_alternate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/rbtn_primary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:layout_weight="1"
+                            android:textSize="12sp"
+                            android:text="Primary Server">
+
+                        </RadioButton>
+
+                        <RadioButton
+                            android:id="@+id/rbtn_alternate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:focusable="false"
+                            android:layout_weight="1"
+                            android:textSize="12sp"
+                            android:text="Alternate Server">
+
+                        </RadioButton>
+                    </RadioGroup>
+
+
+                </LinearLayout>
+
+                <!--               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:text="Server Type ?"
+                                   android:layout_marginLeft="@dimen/activity_horizontal_margin"
+                                   android:textStyle="bold|italic"
+                                   android:textSize="16sp"/>
+
+                              <RadioGroup
+                                   android:id="@+id/rg_server_type"
+                                   android:layout_width="match_parent"
+                                   android:layout_height="wrap_content"
+                                   android:orientation="horizontal"
+                                   android:visibility="visible"
+                                   android:weightSum="2">
+
+                                   <RadioButton
+                                       android:id="@+id/rbtn_primary_server"
+                                       android:layout_width="wrap_content"
+                                       android:layout_height="wrap_content"
+                                       android:layout_weight="1"
+                                       android:text="Primary"/>
+
+                                   <RadioButton
+                                       android:id="@+id/rbtn_secondary_server"
+                                       android:layout_width="wrap_content"
+                                       android:layout_height="wrap_content"
+                                       android:layout_weight="1"
+                                       android:text="Secondary"/>
+
+                               </RadioGroup>-->
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginBottom="35dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/baloginok"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="Login" />
+
+<!--                <Button
+                    android:id="@+id/btn_tst_dialog"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="15dp"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="TEST" />-->
+
+                <Button
+                    android:id="@+id/gps"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/ll_regis_108"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="7dp"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="GPS"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/cancelba"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="7dp"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="@string/cancel"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include     layout="@layout/footer_show_imei_sim_no"/>
+   <!-- <include layout="@layout/footer_layout" />-->
+</RelativeLayout>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:card_view="http://schemas.android.com/tools">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@mipmap/header_image"
+        android:orientation="vertical">
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardUseCompatPadding="true"
+            android:layout_margin="@dimen/margin_one"
+            card_view:cardElevation="0dp"
+            card_view:cardBackgroundColor="@android:color/transparent">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/red_oval"
+                android:backgroundTint="@color/white"
+                android:padding="2dp">
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_watch_later_black_24dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            app:cardUseCompatPadding="true"
+            android:layout_margin="@dimen/margin_one"
+            android:layout_alignParentRight="true"
+            app:cardBackgroundColor="#ffffff">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="2dp">
+                <ImageButton
+                    android:id="@+id/ibtn_bell_msg"
+                    android:layout_width="40dp"
+                    android:layout_height="25dp"
+                    android:visibility="visible"
+                    android:layout_marginRight="10dp"
+                    android:tint="@color/black"
+                    android:background="@drawable/ic_notifications_icon"/>
+
+                <TextView
+                    android:id="@+id/txt_msg_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/red_oval"
+                    android:layout_alignParentRight="true"
+                    android:textSize="10sp"
+                    android:textColor="@color/white"/>
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <RelativeLayout
+            android:id="@+id/rl_user_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/margin_one">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:tint="@color/white"
+                android:src="@drawable/red_oval"/>
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/ic_person_icon"/>
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/rl_user_image"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_size_normal"
+            android:layout_marginTop="5dp"
+            android:text="Hi User Name"/>
+
+    </RelativeLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/top_round_bg"
+        android:backgroundTint="#F3F3F3"
+        android:layout_marginTop="100dp">
+
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@+id/main_menu_recyclerView"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

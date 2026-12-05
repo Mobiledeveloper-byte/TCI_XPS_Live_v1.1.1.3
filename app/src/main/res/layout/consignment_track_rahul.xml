@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+
+<LinearLayout 
+    android:id="@+id/linearimageconsign_101"
+       android:layout_width="200dp"
+       android:layout_height="40dp"
+       android:orientation="horizontal"
+       android:layout_marginTop="5dp"
+       android:layout_centerHorizontal="true"
+	   android:layout_gravity="center"
+       android:gravity="center"> 
+   <ImageView
+    android:id="@+id/imageconsign_rahul101"
+    android:layout_width="200dp"
+    android:layout_height="40dp"
+    android:contentDescription="@string/desc"
+    android:background="@drawable/tci_express_logo_main"
+   />
+</LinearLayout>
+<ScrollView 
+    android:id="@+id/ScrollView_consign_101"
+    android:layout_below="@+id/linearimageconsign_101"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginBottom="30dp"
+    android:layout_marginTop="10dp">
+<LinearLayout
+    
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:orientation="vertical">
+<LinearLayout 
+   
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+   
+    android:background="@drawable/rahul_custome_layout1">
+    <TextView
+      android:id="@+id/consign_name_L_001"
+      android:layout_width="70dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/Status_0"
+      android:textStyle="bold"
+      android:layout_marginLeft="5dp"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+   <TextView
+        android:id="@+id/consign_name_R_001"
+        android:layout_width="230dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_002"
+      android:layout_width="60dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/Date_1"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+    <TextView
+        android:id="@+id/consign_name_R_002"
+        android:layout_width="240dp"
+        android:layout_height="match_parent"
+       android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Date_1"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+   
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_003"
+      android:layout_width="75dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/Number_2"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+      
+    <TextView
+        android:id="@+id/consign_name_R_003"
+        android:layout_width="225dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Number_2"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+   
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_004"
+      android:layout_width="60dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/Origin_3"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+     android:layout_gravity="left" 
+      android:gravity="left"/>
+
+     
+    <TextView
+        android:id="@+id/consign_name_R_004"
+        android:layout_width="240dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+        android:minLines="2"
+        android:text="@string/Origin_3"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+   
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+   
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_005"
+      android:layout_width="110dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/Destination_4"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left" 
+     
+      />
+
+    
+    <TextView
+        android:id="@+id/consign_name_R_005"
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Destination_4"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+   
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_006"
+      android:layout_width="110dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/O_Email_5"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+     android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+     
+    <TextView
+        android:id="@+id/consign_name_R_006"
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/O_Email_5"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+   
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_007"
+      android:layout_width="110dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/D_Email_6"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+    />
+
+    <TextView
+        android:id="@+id/consign_name_R_007"
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/D_Email_6"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+  
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_L_008"
+      android:layout_width="110dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/toll_free_7"
+      android:textStyle="bold"
+      android:layout_marginLeft="5dp"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+     
+    <TextView
+        android:id="@+id/consign_name_R_008"
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+        android:minLines="2"
+        android:text="@string/toll_free_7"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/track_id01"
+    
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/consign_name_R_009"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="20sp"
+      android:text="@string/GET_FULL_TRACKING_DETAIL_8"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:minLines="2"
+      android:textColor="#0B0B0B"
+      android:layout_gravity="center" 
+      android:gravity="center"/>
+
+    
+   
+</LinearLayout>
+
+</LinearLayout>
+</ScrollView>
+<include layout="@layout/footer_layout" />
+</RelativeLayout>

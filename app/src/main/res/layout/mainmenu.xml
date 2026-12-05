@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FA">
+
+    <LinearLayout
+        android:id="@+id/linr_main_l1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="100dp"
+        android:orientation="vertical">
+
+        <!-- ===== App bar: TCI Express logo + start/end day + notifications ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="#FFFFFF"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="18dp"
+            android:paddingRight="12dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:adjustViewBounds="true"
+                android:contentDescription="TCI Express"
+                android:scaleType="fitStart"
+                android:src="@drawable/tci_express_logo_main" />
+
+            <ImageButton
+                android:id="@+id/ib_manual_sync"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_appbar_icon_circle"
+                android:contentDescription="Start / end day"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_header_clock"
+                android:tint="#0B63A5" />
+
+            <RelativeLayout
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginLeft="6dp">
+
+                <ImageButton
+                    android:id="@+id/ibtn_bell_msg"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bg_appbar_icon_circle"
+                    android:contentDescription="Messages"
+                    android:padding="10dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_mm_bell"
+                    android:tint="#0B63A5" />
+
+                <TextView
+                    android:id="@+id/txt_msg_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentRight="true"
+                    android:background="@drawable/red_oval"
+                    android:elevation="3dp"
+                    android:gravity="center"
+                    android:textColor="@color/white"
+                    android:textSize="10sp" />
+
+                <!-- Firebase push status badge (green check / spinning sync / red alert). Tap for details. -->
+                <ImageView
+                    android:id="@+id/txt_push_status"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentBottom="true"
+                    android:contentDescription="Push notification status"
+                    android:elevation="4dp"
+                    android:padding="4.5dp"
+                    android:scaleType="fitCenter" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <!-- brand line: red into blue -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@drawable/bg_brand_line" />
+
+        <!-- ===== Hero card: user info ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/bg_main_menu_hero"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:paddingLeft="18dp"
+            android:paddingTop="18dp"
+            android:paddingRight="18dp"
+            android:paddingBottom="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_hero_avatar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_hero_avatar"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="BA"
+                    android:textColor="#0B63A5"
+                    android:textSize="17sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txt_hero_greeting"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Welcome back"
+                        android:textColor="#C7FFFFFF"
+                        android:textSize="12.5sp" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif-medium"
+                        android:singleLine="true"
+                        android:textColor="#FFFFFF"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_role"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_hero_role_pill"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.06"
+                        android:paddingLeft="9dp"
+                        android:paddingTop="2dp"
+                        android:paddingRight="9dp"
+                        android:paddingBottom="2dp"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10.5sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="#2EFFFFFF" />
+
+            <!-- Branch | BA code | Today -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.1"
+                        android:text="BRANCH"
+                        android:textColor="#A6FFFFFF"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_branch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:singleLine="true"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center_vertical"
+                    android:background="#2EFFFFFF" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.2"
+                    android:orientation="vertical"
+                    android:paddingLeft="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.1"
+                        android:text="BA CODE"
+                        android:textColor="#A6FFFFFF"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:singleLine="true"
+                        android:text="-"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center_vertical"
+                    android:background="#2EFFFFFF" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingLeft="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.1"
+                        android:text="TODAY"
+                        android:textColor="#A6FFFFFF"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:singleLine="true"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="4dp"
+                android:layout_height="18dp"
+                android:background="@drawable/bg_section_accent" />
+
+            <TextView
+                android:id="@+id/txt_menu_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="9dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Services"
+                android:textColor="#0F2440"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <!-- ===== Menu grid (items come from MainMenuAdapter) ===== -->
+        <GridView
+            android:id="@+id/rs_listViewid_011"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:cacheColorHint="@android:color/transparent"
+            android:clipToPadding="false"
+            android:horizontalSpacing="12dp"
+            android:listSelector="@android:color/transparent"
+            android:numColumns="2"
+            android:paddingLeft="16dp"
+            android:paddingTop="10dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="16dp"
+            android:scrollbars="none"
+            android:stretchMode="columnWidth"
+            android:verticalSpacing="12dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rahul_layout_tcil101"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:background="@drawable/rounded_corner"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/data_sync101"
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/rd_cr"
+            android:drawableRight="@drawable/arrow"
+            android:gravity="left|center"
+            android:padding="7dp"
+            android:text="@string/d_sync"
+            android:textColor="@color/text_color_change"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+
+        android:id="@+id/rahul_101_tci102"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rahul_layout_tcil101"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/rounded_corner"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/data_sync102"
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/rd_cr"
+            android:drawableRight="@drawable/arrow"
+            android:gravity="left|center"
+            android:padding="7dp"
+            android:text="@string/tr_ac"
+            android:textColor="@color/text_color_change"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rahul_101_tci102"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/rounded_corner"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/data_sync103"
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:background="@drawable/rd_cr"
+            android:drawableRight="@drawable/arrow"
+            android:gravity="left|center"
+            android:padding="7dp"
+            android:text="@string/reprt"
+            android:textColor="@color/text_color_change"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+    <RelativeLayout
+        android:id="@+id/footer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_two">
+
+        <include layout="@layout/footer_menu_options_ba" />
+
+
+    </RelativeLayout>
+
+
+
+<!--    <include     layout="@layout/footer_layout"/>-->
+
+    <include     layout="@layout/footer_show_imei_sim_no"/>
+
+
+<!--
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        android:background="@color/white"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/main_consignment_tracking"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="33"
+            android:src="@drawable/ic_consignment"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/light_grey" />
+
+        <ImageView
+            android:id="@+id/main_branch_locator"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="33"
+            android:src="@drawable/ic_locator"/>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/light_grey" />
+
+        <ImageView
+            android:id="@+id/main_freight_calculator"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="33"
+            android:src="@drawable/ic_calculator"/>
+
+    </LinearLayout>
+-->
+
+    <!--<LinearLayout
+
+        android:layout_width="fill_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:layout_marginTop="380dp"
+        android:background="@drawable/backgrond_track">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:gravity="center_vertical"
+            android:weightSum="2">
+
+            <ImageButton
+                android:id="@+id/tracking_cn_101"
+                android:layout_width="131dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="0dp"
+                android:layout_weight="2"
+                android:background="@drawable/doc_img_track"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="57dp"
+            android:layout_marginRight="25dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:weightSum="1.2">
+
+            <ImageButton
+                android:id="@+id/branch_sr_102"
+                android:layout_width="71dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:background="@drawable/branch_loc_img"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+        </LinearLayout>-->
+
+
+
+</RelativeLayout>

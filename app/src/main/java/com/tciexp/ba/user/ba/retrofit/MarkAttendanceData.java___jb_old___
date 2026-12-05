@@ -1,0 +1,41 @@
+package com.tcil.xps.user.ba.retrofit;
+
+import com.tcil.xps.commons.MethodsConstants;
+import com.tcil.xps.util.Util;
+
+import org.simpleframework.xml.Element;
+import org.simpleframework.xml.Namespace;
+import org.simpleframework.xml.Root;
+
+/**
+ *   Followed - https://stackoverflow.com/questions/37825990/post-soap-xml-request-with-retrofit
+ */
+
+@Root(name = MethodsConstants.METHOD_MARK_BA_ATTENDANCE, strict = false)           // GetInfoByState
+@Namespace(reference = RetrofitClient.BASE_URL_TRIAL)                              // http://www.webserviceX.NET
+public class MarkAttendanceData {
+
+    @Element(name = "**************", required = false)                            // USCity
+    private String attendanceStatus;
+
+    @Element(name = "**************", required = false)
+    private String attendanceStatus;
+
+    @Element(name = "**************", required = false)
+    private String attendanceStatus;
+
+    @Element(name = "**************", required = false)
+    private String attendanceStatus;
+
+    @Element(name = "**************", required = false)
+    private String attendanceStatus;
+
+
+    public String getAttendanceStatus() {
+        return attendanceStatus;
+    }
+
+    public void setAttendanceStatus(String attendanceStatus) {
+        this.attendanceStatus = attendanceStatus;
+    }
+}

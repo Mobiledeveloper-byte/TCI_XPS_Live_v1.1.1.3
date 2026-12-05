@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light TCI-blue circle behind app bar icons, with a ripple on tap -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#330B63A5">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#EAF2FA" />
+        </shape>
+    </item>
+</ripple>

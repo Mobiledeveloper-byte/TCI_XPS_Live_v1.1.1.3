@@ -1,0 +1,10 @@
+/*
+ * Copyright 2012 the original author or authors.
+ *
+ * Licensed under the Apache Lice
+ 
+ key_alias = tci
+
+path = E:\Android_Navdeep\keystore\tciexpressba.jks
+
+pass = 12345678

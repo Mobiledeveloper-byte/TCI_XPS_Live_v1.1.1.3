@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main Menu hero card: TCI Express blue gradient with red "express" stripes (from the red X of the logo) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- base: brand blue gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#0B63A5"
+                android:startColor="#06386B"
+                android:type="linear" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <!-- soft light sweep on the right -->
+    <item
+        android:width="200dp"
+        android:height="200dp"
+        android:gravity="right|top"
+        android:right="-80dp"
+        android:top="-110dp">
+        <shape android:shape="oval">
+            <solid android:color="#14FFFFFF" />
+        </shape>
+    </item>
+    <!-- red express stripe -->
+    <item
+        android:width="14dp"
+        android:height="150dp"
+        android:gravity="right|top"
+        android:right="62dp"
+        android:top="-25dp">
+        <rotate
+            android:fromDegrees="28"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape android:shape="rectangle">
+                <solid android:color="#D9DE3344" />
+            </shape>
+        </rotate>
+    </item>
+    <!-- thin second stripe -->
+    <item
+        android:width="5dp"
+        android:height="150dp"
+        android:gravity="right|top"
+        android:right="38dp"
+        android:top="-25dp">
+        <rotate
+            android:fromDegrees="28"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape android:shape="rectangle">
+                <solid android:color="#80DE3344" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

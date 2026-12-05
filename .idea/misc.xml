@@ -1,0 +1,19 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/TCI_XPS_Live_v1.1.1.3NewT/TCI_XPS_Live_v1.1.1.3/app/src/main/res/layout/delevery_data_layout.xml" value="0.27760416666666665" />
+        <entry key="..\:/TCI_XPS_Live_v1.1.1.3NewT/TCI_XPS_Live_v1.1.1.3/app/src/main/res/layout/menu_bod_customer_list.xml" value="0.27760416666666665" />
+        <entry key="..\:/TCI_XPS_Live_v1.1.1.3NewT/TCI_XPS_Live_v1.1.1.3/app/src/main/res/layout/pickup_new_activity.xml" value="0.27760416666666665" />
+        <entry key="..\:/TCI_XPS_Live_v1.1.1.3NewT/TCI_XPS_Live_v1.1.1.3/app/src/main/res/layout/pickup_proposed_activity.xml" value="0.27760416666666665" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="corretto-11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

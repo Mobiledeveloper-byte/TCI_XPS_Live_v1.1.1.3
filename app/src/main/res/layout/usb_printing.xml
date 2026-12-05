@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/search_tv5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:gravity="center_vertical"
+        android:text="Enter Docket No"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etxt_docket_no"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/rahul_custome_layout"
+        android:ems="3"
+        android:maxLength="12"
+        android:hint="Docket No"
+        android:inputType="number"
+        android:padding="3dip" />
+
+    <Button
+        android:id="@+id/btn_docket_submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="4dp"
+        android:background="#FA8258"
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:imeOptions="actionDone"
+        android:text="@string/submit" />
+
+</LinearLayout>

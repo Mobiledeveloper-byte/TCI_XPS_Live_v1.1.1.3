@@ -1,0 +1,1045 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/alpha_background"
+    tools:context=".user.ba.pickup.OnlineMbgPickup">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:textColor="@color/black"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="Online MBG PickUp"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/textView">
+
+        <LinearLayout
+            android:id="@+id/lay_parent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/lay_bookingID"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="BOOKING ID "
+                    android:textStyle="bold"
+                    android:layout_weight="0.9"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <Spinner
+                    android:id="@+id/spinner_Booking"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_sppiner"
+                    android:layout_weight="2.1"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNEE NAME"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Customer Code: "
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_weight="1.2"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cust_code"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.7"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="customer code"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNOR NAME: "
+                    android:textStyle="bold"
+                    android:layout_weight="0.9"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnor_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.1"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNOR NAME"/>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNEE NAME: "
+                    android:textStyle="bold"
+                    android:layout_weight="0.9"
+                    android:layout_marginStart="2dp"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnee_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.1"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNEE NAME"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNOR ADD: "
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_weight="0.7"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnor_add"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.3"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNOR ADD"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNEE ADD: "
+                    android:textStyle="bold"
+                    android:layout_weight="0.7"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnee_add"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.3"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNEE ADD"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNOR EMAIL: "
+                    android:textStyle="bold"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnor_email"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNOR mail"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CNEE EMAIL: "
+                    android:textStyle="bold"
+                    android:layout_weight="1"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/cnee_email"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:textSize="12dp"
+                    android:textColor="@color/darks"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="CNEE MAIL"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_mobile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="CNOR Mobile"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="2dp"
+                        android:padding="1dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/cnor_mob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:hint="CNOR Mobile"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="CNEE Mobile"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        android:padding="1dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/cnne_mob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:textAlignment="center"
+                        android:hint="CNEE Mobile"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_bas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Division"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="3dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/division"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:hint="Enter Basis"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/black"
+                        android:text="Basis"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/basis"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:hint="Enter Division"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_pin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="CNOR PINCODE"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="2dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/pincode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Pincode"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="CNEE PINCODE"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/cnee_pin"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:textAlignment="center"
+                        android:hint="Enter PINCODE"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Total PKT  : "
+                    android:textStyle="bold"
+                    android:layout_weight="1.1"
+                    android:textColor="@color/black"
+
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/totpkt"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.9"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:textColor="@color/darks"
+                    android:hint="Enter Total pkt"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_weight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="ACTUAL WEIGHT  : "
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_weight="1.1"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/actualWt"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.9"
+                    android:layout_marginStart="3dp"
+                    android:textColor="@color/darks"
+                    android:textAlignment="center"
+                    android:hint="Enter actual weight"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lay_chargeWeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="CHARGE WEIGHT  : "
+                    android:textStyle="bold"
+                    android:layout_weight="1.1"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/chargeWt"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.9"
+                    android:layout_marginStart="3dp"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/darks"
+                    android:textAlignment="center"
+                    android:hint="Enter charge weight"/>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/calBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"
+                android:weightSum="3">
+
+                <Button
+                    android:id="@+id/btn_Cal_freight"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Calculate Total Freight "
+                    android:textStyle="bold"
+                    android:layout_weight="3"
+                    android:layout_marginStart="2dp"
+                    android:background="@drawable/button_layout"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+            <GridLayout
+                android:id="@+id/grid_frt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:columnCount="2"
+                android:rowCount="3"
+                android:visibility="gone"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Freight"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="2dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/freight"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fuel Surface"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/fuelSurface"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Sub Total"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/SubTotal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="GST 18 %"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/gst"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:textAlignment="center"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="2"
+                    android:layout_column="0"
+                    android:layout_marginTop="17dp"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="        TOTAL FREIGHT :"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="2"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+
+                    <EditText
+                        android:id="@+id/total"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+            </GridLayout>
+
+            <LinearLayout
+                android:id="@+id/totl_frgt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="TOTAL FREIGHT PAID  : "
+                    android:textStyle="bold"
+                    android:layout_weight="1.5"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/tot_frieght"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:textColor="@color/darks"
+                    android:hint="Enter Total freight"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Balance Amount to collect : "
+                    android:textStyle="bold"
+                    android:layout_weight="1.6"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/balance_amount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.4"
+                    android:textColor="@color/red"
+                    android:textStyle="bold"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:hint="Enter Total freight"/>
+
+            </LinearLayout>
+
+
+            <GridLayout
+                android:id="@+id/gridLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:columnCount="2"
+                android:rowCount="8"
+                android:orientation="horizontal">
+
+                <!-- Row 1 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="INVOICE NO"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:layout_marginStart="2dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/inv_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="INVOICE DATE"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/inv_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="INVOICE VALUE"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/inv_value"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:textColor="@color/darks"
+                        android:layout_marginStart="3dp"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="EWB NO"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/EWB_NO"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+            </GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Goods Des  : "
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_weight="0.8"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/goods"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.2"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:textColor="@color/darks"
+                    android:textSize="16sp"
+                    android:hint="Enter goods and description"/>
+
+            </LinearLayout>
+
+            <GridLayout
+                android:id="@+id/gridPayment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="2"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Payment Id"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="2dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/paymentId"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="0"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Payment Status"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/payStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="0"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Payment Date"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginStart="2dp"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/paymentDtd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_row="1"
+                    android:layout_column="1"
+                    android:layout_columnWeight="1">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="PAN NO"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textAlignment="center"
+                        android:textSize="16sp"/>
+                    <EditText
+                        android:id="@+id/panNo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="3dp"
+                        android:textAlignment="center"
+                        android:textColor="@color/darks"
+                        android:hint="Enter Value"/>
+                </LinearLayout>
+
+            </GridLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="GSTIN  : "
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_weight="0.8"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+                <EditText
+                    android:id="@+id/gstIn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2.2"
+                    android:layout_marginStart="3dp"
+                    android:textAlignment="center"
+                    android:textColor="@color/darks"
+                    android:hint="Enter GSTIN"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:weightSum="3">
+
+                <Button
+                    android:id="@+id/submitOnline"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Submit"
+                    android:textStyle="bold"
+                    android:layout_weight="3"
+                    android:background="@drawable/button_layout"
+                    android:layout_marginStart="2dp"
+                    android:textSize="16sp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

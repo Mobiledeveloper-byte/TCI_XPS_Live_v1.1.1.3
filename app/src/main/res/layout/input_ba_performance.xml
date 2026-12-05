@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/activity_horizontal_margin"
+        android:background="@color/white"
+        android:orientation="vertical"
+        android:padding="@dimen/activity_horizontal_margin">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etxt_perform_brn_code"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters"
+                android:hint="BRN code"
+                android:layout_weight="8"
+                android:focusable="false"
+                android:maxLength="4"
+                android:visibility="visible"/>
+
+<!--            <Button
+                android:id="@+id/btn_perform_brn_ok"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/button_layout"
+                android:layout_weight="2"
+                android:text="OK"/>-->
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etxt_perform_dte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:editable="false"
+            android:hint="Select Date"
+            android:focusable="false"/>
+
+        <Spinner
+            android:id="@+id/spn_option_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown"
+            />
+
+        <Button
+            android:id="@+id/btn_perform_ok"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/button_layout"
+            android:text="OK" />
+
+    </LinearLayout>
+
+</LinearLayout>

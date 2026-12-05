@@ -1,0 +1,66 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/alpha_background"
+    >
+
+    <TextView
+        android:id="@+id/txt_title_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="Consignment Tracking"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_title_heading"
+        android:layout_margin="10dp"
+        android:orientation="vertical">
+
+
+        <!--        <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="left"
+                    android:text="Consignment Number"
+                    android:textColor="@color/theme_color"
+                    android:layout_marginTop="20dp"
+                    android:textSize="18sp" />-->
+
+        <EditText
+            android:layout_marginTop="20dp"
+            android:id="@+id/edit_consignment_number"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="10dp"
+            android:layout_margin="20dp"
+            android:background="@drawable/etxt_shape"
+            android:hint="Enter Consignment Number"
+            android:inputType="number"
+            android:maxLength="12" />
+
+
+        <Button
+            android:id="@+id/btn_consignment_track"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="10dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/button_layout"
+            android:padding="10dp"
+            android:text="Track"
+            android:textColor="@android:color/white" />
+
+
+    </LinearLayout>
+
+</RelativeLayout>

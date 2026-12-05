@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+ Copyright (C) 2008 ZXing authors
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ -->
+<resources>
+    <color name="transparent">#00000000</color>
+
+    <color name="brcde">#086A87</color>
+    <color name="contents_text">#ff000000</color>
+    <color name="encode_view">#ffffffff</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+
+    <color name="possible_result_points">#F5D0A9</color>
+    <color name="red">#CC0000</color>
+    <color name="result_image_border">#ff526F35</color>
+    <color name="result_minor_text">#ffc0c0c0</color>
+    <color name="result_points">#c07FFF00</color>
+    <color name="result_text">#ffffffff</color>
+    <color name="result_view">#b0000000</color>
+
+    <color name="status_view">#50000000</color>
+    <color name="status_text">#ffffffff</color>
+
+    <color name="viewfinder_frame">#ff526F35</color>
+    <color name="viewfinder_laser">#ff7FFF00</color>
+    <color name="viewfinder_mask">#607CFC00</color>
+
+    <color name="green">#006600</color>
+
+    <color name="orange">#FA8258</color>
+
+    <color name="normal_start">#FF9B00</color>
+    <color name="change_state">#FF9B00</color>
+    <color name="normal_end">#904321</color>
+    <color name="normal_border">#EDB9AF</color>
+    <color name="normal_text">#000000</color>
+    <color name="normal_start_multi">#CB5500</color>
+    <color name="normal_end_multi">#F88800</color>
+
+    <color name="pressed_start">#822300</color>
+    <color name="pressed_end">#D7530F</color>
+    <color name="pressed_border">#EDBAB0</color>
+    <color name="pressed_text">#FFFFFF</color>
+    <color name="pressed_start_multi">#F88800</color>
+    <color name="pressed_end_multi">#CB5500</color>
+
+    <color name="focused_start">#944224</color>
+    <color name="focused_end">#D8703B</color>
+    <color name="focused_border">#862501</color>
+    <color name="focused_text">#000000</color>
+    <color name="focused_start_multi">#F88800</color>
+    <color name="focused_end_multi">#CB5500</color>
+    <color name="focused_start_multi_1">#FDD401</color>
+    <color name="focused_end_multi_1">#E68E15</color>
+
+    <color name="disabled_start">#EAB6A6</color>
+    <color name="disabled_end">#C9AB9D</color>
+    <color name="disabled_border">#EBC7BE</color>
+    <color name="disabled_text">#EBC7BE</color>
+    <color name="disabled_start_multi">#EFC49A</color>
+    <color name="disabled_end_multi">#E0B18E</color>
+
+    <color name="disabled_and_focused_start">#C29B8C</color>
+    <color name="disabled_and_focused_end">#E2AE94</color>
+    <color name="disabled_and_focused_border">#B27E6B</color>
+    <color name="disabled_and_focused_text">#B27E6B</color>
+    <color name="disabled_and_focused_start_multi">#F2E08F</color>
+    <color name="disabled_and_focused_end_multi">#EAC896</color>
+
+
+    <color name="tabMedium">#2B2B2B</color>
+    <color name="tabDark">#000000</color>
+    <color name="tabTransparent">#10ffffff</color>
+
+    <color name="color_preloader_start">#816060</color>
+    <color name="color_preloader_center">#816060</color>
+    <color name="color_preloader_end">#ff56a9c7</color>
+
+    <color name="textviewnorm">#190707</color>
+    <color name="textviewchange">#86B404</color>
+
+    <color name="action_bar">#FC7609</color>
+    <color name="action_bar_text">#FFFFFF</color>
+
+    <color name="normal">#2E2E2E</color>
+    <color name="pressed">#F5DA81</color>
+
+    <color name="black">#000000</color>
+    <color name="grey">#808080</color>
+    <color name="light_grey">#ededed</color>
+    <color name="text_grey">#9c9b9b</color>
+    <color name="sky_blue">#daedf4</color>
+    <color name="sky_blue_colorPrimaryDark">#badeec</color>
+    <color name="dark_sky_blue">#ff56a9c7</color>
+    <color name="blue_highlight">#FFADE1F4</color>  <!-- 9adaf1-->
+    <color name="magenta">#ff5eb4</color>
+    <color name="light_magenta">#FFFFA6D6</color>
+
+    <color name="light_transparent">#CC000000</color>
+    <color name="theme_color">#000000</color>
+    <color name="darks">#575B63</color>
+
+    <color name="ultra_dark">#29303F</color>
+    <color name="dark">#696E79</color>
+    <color name="ultra_dark_overlay">#0D29303F</color>
+
+    <color name="rate_value">#000000</color>
+    <color name="colorPrimary">#0093DD</color>
+
+    <color name="grey_row_title">#a1a0a0</color>
+    <color name="grey_light">#D6D5D5</color>
+    <color name="transparent_white">#66FFFFFF</color>
+    <color name="lightBackgroundColor">#FFFFFF</color> <!-- Replace with your desired color code -->
+    <color name="btn_disabled">#FFFFB69D</color>
+</resources>

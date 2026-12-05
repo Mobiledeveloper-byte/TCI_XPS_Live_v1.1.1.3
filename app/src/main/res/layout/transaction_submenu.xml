@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:id="@+id/linr_main_l1_1033"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tranc_head"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/textview_background"
+            android:gravity="center"
+            android:text="TRANSACTION"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <ListView
+            android:id="@+id/rs_listViewid_sublist_012_rahul_101"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_corner"
+            android:clickable="true"
+            android:divider="#2ECCFA"
+            android:dividerHeight="3dip" />
+
+    </LinearLayout>
+    <include layout="@layout/footer_menu_options_ba" />
+    <include layout="@layout/footer_layout" />
+</RelativeLayout>

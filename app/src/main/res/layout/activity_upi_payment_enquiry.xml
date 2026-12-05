@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.UPIPaymentEnquiryActivity">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="4dp" />
+    <TextView
+        android:id="@+id/txt_menu_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:textSize="@dimen/text_size_normal1"
+                android:paddingLeft="5dp"
+                android:gravity="center|left"
+                android:background="@drawable/edit_text"
+                android:text="Branch : "/>
+            <EditText
+                android:id="@+id/et_branch_name"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:paddingLeft="5dp"
+                android:inputType="textCapCharacters"
+                android:maxLength="4"
+                android:lines="1"
+                android:background="@drawable/edit_text"
+                android:hint="@string/branch_name"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".6"
+                android:gravity="center|left"
+                android:textColor="@color/black"
+                android:paddingLeft="5dp"
+                android:textSize="@dimen/text_size_normal1"
+                android:background="@drawable/edit_text"
+                android:text="Search By :"/>
+            <RadioGroup
+                android:id="@+id/radioDateWise"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text"
+                android:layout_weight=".9">
+                <RadioButton
+                    android:id="@+id/radioBillDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Bill Date"/>
+                <RadioButton
+                    android:id="@+id/radioReceiveDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Payment Receive Date"/>
+            </RadioGroup>
+
+            <EditText
+                android:id="@+id/et_date"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="left|center"
+                android:paddingLeft="5dp"
+                android:focusable="false"
+                android:inputType="date"
+                android:background="@drawable/edit_text"
+                android:hint="@string/branch_name"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:textSize="@dimen/text_size_normal1"
+                android:gravity="center|left"
+                android:paddingLeft="5dp"
+                android:background="@drawable/edit_text"
+                android:text="Search By Bill Number :"/>
+            <EditText
+                android:id="@+id/et_bill_no"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingLeft="5dp"
+                android:inputType="number"
+                android:maxLength="10"
+                android:lines="1"
+                android:background="@drawable/edit_text"
+                android:hint="Bill Number"/>
+
+        </LinearLayout>
+        <Button
+            android:id="@+id/btn_show_payment"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_margin="@dimen/margin_two"
+            android:background="@drawable/button_save"
+            android:textColor="@color/white"
+            android:text="Show"/>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"/>
+
+</LinearLayout>

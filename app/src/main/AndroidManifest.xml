@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!--
+    <protected-broadcast android:name="android.intent.action.SCREEN_OFF" />
+    <protected-broadcast android:name="android.intent.action.SCREEN_ON" />
+    <protected-broadcast android:name="android.intent.action.USER_PRESENT" />
+    <protected-broadcast android:name="android.intent.action.TIME_SET" />
+    <protected-broadcast android:name="android.intent.action.TIME_TICK" />
+    <protected-broadcast android:name="android.intent.action.TIMEZONE_CHANGED" />
+    <protected-broadcast android:name="android.intent.action.PRE_BOOT_COMPLETED" />
+    <protected-broadcast android:name="android.intent.action.MCC_CHANGED" />
+    -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" /> <!-- <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/> -->
+    <!-- <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/> -->
+    <!-- <uses-permission android:name="android.permissionMANAGE_EXTERNAL_STORAGE" -->
+    <!-- tools:ignore="ScopedStorage"/> -->
+    <permission
+        android:name="com.tciexp.ba"
+        android:protectionLevel="signature" />
+    <permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+
+    <uses-permission
+        android:name="android.permission.CAMERA"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.CAMERA"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="com.symbol.emdk.permission.EMDK" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <uses-feature android:name="android.hardware.camera" />
+    <uses-feature android:name="android.hardware.usb.UsbDevice" />
+    <uses-feature android:name="android.hardware.usb.host" />
+    <uses-feature android:name="android.hardware.usb.accessory" />
+    <uses-feature android:name="android.hardware.usb.UsbManager" />
+    <uses-feature android:name="android.hardware.usb.UsbRequest" />
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:maxSdkVersion="37" />
+
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission
+        android:name="android.permission.CALL_PHONE"
+        android:maxSdkVersion="37" /> <!-- <uses-permission android:name="android.permission.GET_ACCOUNTS" /> -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_STATE"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="37" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION"
+        android:maxSdkVersion="37" />
+    <uses-permission
+        android:name="android.permission.ACCESS_BACKGROUND_LOCATION"
+        android:maxSdkVersion="37" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_INTERNAL_STORAGE" /> <!-- <uses-permission android:name="android.permission.SEND_SMS" /> -->
+    <!--
+    <uses-permission android:name="android.permission.ACCESS_GPS" />
+    <uses-permission android:name="android.permission.ACCESS_ASSISTED_GPS" />
+    <uses-permission android:name="android.permission.ACCESS_LOCATION" />
+    -->
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" /> <!-- <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" /> -->
+    <queries>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+    </queries> <!-- chng maxsdkversion -->
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:maxSdkVersion="37" />
+
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE " />
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <application
+        android:name=".commons.App"
+        android:exported="true"
+        android:extractNativeLibs="false"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/tci_express_logo"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:requestLegacyExternalStorage="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="false"
+        tools:ignore="GoogleAppIndexingWarning">
+
+        <!-- Shows the exact crash message on screen (see commons/CrashHandler) -->
+        <activity
+            android:name=".commons.CrashActivity"
+            android:exported="false"
+            android:label="App crashed"
+            android:process=":crash"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+
+        <activity
+            android:name=".activity.Booking_QR"
+            android:theme="@style/Theme.AppCompat.Light">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+
+        <activity
+            android:name=".activity.PickupChargesSundry"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.PickupTest"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.SundryFreightCalculator"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.Delivery_Token"
+            android:theme="@style/Theme.AppCompat.Light">
+            android:exported="true">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.BaBusiness"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.CustomerReferForm"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".activity.CustomerReference"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+
+        <uses-library
+            android:name="com.symbol.emdk"
+            android:required="false" />
+
+        <!-- Firebase Cloud Messaging -->
+        <service
+            android:name=".fcm.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notifications_icon" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="tci_ba_default" />
+
+        <activity
+            android:name=".tcixps.delevery.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:noHistory="false"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".user.ba.pickup.PrintDocketWiseListActivity" />
+        <activity android:name=".user.ba.pickup.PrintStickerWiseListActivity" />
+        <activity
+            android:name=".printing.bluetooth.booking_slip.LivePrintBookingSlip"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.pickup.AlertFreightHelpActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".user.ba.pickup.helper.AllCustomerSearchActivity"
+            android:label=""
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".user.ba.pickup.PickupNewActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".user.ba.pickup.pickup_proposed.PickupProposedActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".room.pickup.entry.PickupRoomActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" /> <!-- AppThemeCompat  Theme.AppCompat.Light -->
+        <!--
+<android:excludeFromRecents="true"
+        android:screenOrientation="portrait"
+        android:theme="@android:style/Theme.Dialog" />
+        -->
+        <activity
+            android:name=".barcode.tci.xps_main_barcode.CaptureActivity"
+            android:clearTaskOnLaunch="true"
+            android:configChanges="orientation|keyboardHidden"
+            android:screenOrientation="landscape"
+            android:stateNotNeeded="true"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <activity
+            android:name=".barcode.tci.xps_main_barcode.DecoderActivity"
+            android:clearTaskOnLaunch="false"
+            android:configChanges="orientation|keyboardHidden"
+            android:screenOrientation="landscape"
+            android:stateNotNeeded="true"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <activity
+            android:name=".barcode.tci.xps_main_barcode.EncoderActivity"
+            android:clearTaskOnLaunch="false"
+            android:configChanges="orientation|keyboardHidden"
+            android:screenOrientation="landscape"
+            android:stateNotNeeded="true"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <activity
+            android:name=".tcixps.delevery.UserRegistration_Page"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.login.BA_Login"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.MainMenu_VBA"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Verify_OTP"
+            android:noHistory="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.commons.TrackConsignment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.commons.Branch_Locatore"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.commons.Consignment_Track_Detail"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Branch_Hold_Class"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.TCI_Branch_Detail"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Data_Sync"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Custome_Message"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.delivery.Delivery_Data_View_DWS"
+            android:configChanges="orientation|keyboardHidden|screenSize|locale"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.delivery.Delevery_Summary_Report"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.delivery.CaptureAct"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:theme="@style/zxing_CaptureTheme" />
+        <activity
+            android:name=".user.ba.Data_Sync_Submenu"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".tcixps.delevery.Transaction_Submenu"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.BarCode_Scann"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Activation_Pending"
+            android:screenOrientation="portrait" />
+        <activity android:name=".tcixps.delevery.Download_APK" />
+        <!--
+<activity
+            android:name=".user.ba.pickup.PickUp_Summary_Report"
+            android:screenOrientation="portrait" />
+        -->
+        <activity
+            android:name=".user.ba.pickup.PickUp_Summary_Report"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".user.ba.pickup.OnlineMbgPickup"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".user.ba.pickup.CalculateFreightPickup"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".user.ba.pickup.ShowPendingSticker"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".user.ba.pickup.Pick_Up_Data_Class"
+            android:screenOrientation="portrait"
+            android:theme="@style/MenuItemTheme" />
+        <!--
+<activity
+            android:name="com.tcil.xps.tcixps.delevery.Tab_BarActivity"
+            android:screenOrientation="portrait" >
+        </activity>
+        -->
+        <activity
+            android:name=".tcixps.delevery.Tab1"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.pickup.pickup_proposed.TabProposed"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".room.pickup.entry.TabRoomActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Tab2"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.Random_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.TabBar"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.employee.Staff_Main_Menu"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.employee.Staff_Sub_Menu_1"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.employee.Child_Menu"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".tcixps.delevery.WebActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".tcixps.delevery.simplecropimage.CropImage" />
+        <activity android:name=".tcixps.delevery.ReportMenu" />
+        <activity android:name=".tcixps.delevery.PinCodeEnqury" />
+        <activity android:name=".tcixps.delevery.FreightCalculatorXPS" />
+        <activity android:name=".user.ba.pickup.UploadPickups" />
+        <activity android:name=".user.ba.pickup.pickup_proposed.UploadProposedPickups" /> <!-- @Author - Navdeep Singh -->
+        <activity
+            android:name=".printing.bluetooth.connectivity.ScanBluetoothDevice"
+            android:theme="@android:style/Theme.Holo.Dialog.NoActionBar" />
+        <activity
+            android:name=".printing.bluetooth.connectivity.DeviceListActivity"
+            android:theme="@android:style/Theme.Holo.Dialog" />
+        <activity android:name=".tcixps.delevery.PrintingRecieptSubMenu" />
+        <activity
+            android:name=".user.ba.pickup.PickupInvoiceNoHelperActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".user.ba.pickup.PickupMultipleInvoiceTable"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.pickup.pickup_proposed.PickupProposedMultipleInvoiceActivity"
+            android:screenOrientation="portrait" />
+        <!--
+<meta-data
+            android:name="io.fabric.ApiKey"
+            android:value="ff28a307ab7b411ef36a8bf4c23798ecb8d10f6c" />
+        -->
+        <!--
+ <service
+            android:name=".gps.UserLocationService"
+            android:exported="false"
+
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        -->
+        <!-- android:process=":service" -->
+        <service
+            android:name=".gps.UserLocationService"
+            android:exported="true" /> <!-- //change by dev exported true -->
+        <receiver
+            android:name=".gps.BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.REBOOT" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".gps.StartAlarmReceiver" />
+        <!--
+        <receiver android:name=".util.OnInstall">
+                    <intent-filter>
+                        <action android:name="android.intent.action.PACKAGE_INSTALL" />
+                        <action android:name="android.intent.action.PACKAGE_ADDED" />
+
+                        <data android:scheme="com.tcil.xps" />
+                    </intent-filter>
+                </receiver>
+        -->
+        <activity
+            android:name=".gps.GpsAlertActivity"
+            android:theme="@style/Theme.Transparent" />
+        <activity
+            android:name=".user.employee.credit.activity.CreditPolicyActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".user.employee.newbranch.ChangeDocketBranch"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.employee.newbranch.ChangeBranchList"
+            android:screenOrientation="portrait" />
+        <activity android:name=".user.commons.TciExpressBranchLocator" />
+        <activity android:name=".user.commons.TciExpressBranchDetails" />
+        <activity android:name=".user.commons.TciExpressConsignmentTracking" />
+        <activity android:name=".user.commons.TciExpressConsignmentTrackingDetails" />
+        <activity android:name=".user.commons.TciExpressFreightCalculator" />
+        <activity android:name=".user.commons.WebviewPage" />
+        <activity
+            android:name=".user.employee.damrage.DamrageApprovalList"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".user.employee.damrage.DamrageApprovalDetails"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat"
+            android:windowSoftInputMode="stateVisible|adjustPan" />
+
+        <provider
+            android:name=".tcixps.delevery.GenericFileProvider"
+            android:authorities="com.tciexp.ba.tcixps.delevery.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider> <!-- New Change -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".StaffMainMenuGrid"
+            android:screenOrientation="portrait" />
+        <activity android:name=".user.ba.pickup.CustCodeHelperActivity" /> <!-- <receiver android:name=".gps.GpsOnReceiver" /> -->
+        <!--
+<receiver
+            android:name=".gps.NetworkChangeReceiver"
+            android:label="NetworkChangeReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+                <action android:name="android.net.wifi.WIFI_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        -->
+        <!-- OSM map activity -->
+        <activity
+            android:name=".openstreetmapba.MapsMainActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/MapsTheme" />
+        <activity
+            android:name=".openstreetmapba.BaLocationsOnDemandActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".openstreetmapba.OsmdroidDemoMap"
+            android:screenOrientation="portrait"
+            android:theme="@style/MapsTheme" /> <!-- MAIN MENU -->
+        <activity
+            android:name=".main_menu.menu_fod_bd.activity.FodToBodDateSelectActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity android:name=".main_menu.menu_fod_bd.activity.FodToBodListviewActivity" />
+        <activity
+            android:name=".main_menu.msr_help.activity.MsrHelpEnquiryActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/CompatTheme" />
+        <activity
+            android:name=".main_menu.bod_customer.InputBodBranchCodeActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".main_menu.bod_customer.BodCustomerListActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name=".main_menu.BellMessagesActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".options.InputForBaPerformanceActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".options.DlyPerformanceActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.sticker_scanning.StickerScanningActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".user.ba.sticker_scanning.StickerOutscanReportActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.sticker_scanning.StickerOutScanReportDetailActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.sticker_scanning.StickerOutscanLocalReportActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.sticker_scanning.StickerOutscanReportSummaryActivity"
+            android:screenOrientation="portrait" />
+
+        <service android:name=".user.ba.sticker_scanning.CustomInputMethodService" />
+
+        <activity android:name=".user.ba.sticker_scanning.CustomerStickerReportFormActivity" />
+        <activity android:name=".user.ba.sticker_scanning.CustomerStickerReportListActivity" />
+        <activity
+            android:name=".user.ba.pickup.PickupBkgSlipDocketListActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".room.pickup.bkg_slip.BkgSlipDocketListRoomActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".user.ba.pickup.box_sticker_printing.StickerPrintFromBoxActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/CompatTheme" />
+        <activity
+            android:name=".user.ba.pickup.pickup_proposed.PickupChargesActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".user.ba.pickup.pickup_proposed.PickupPreviewActivity"
+            android:theme="@style/DialogTransparent" />
+        <!--
+        <activity android:name=".user.ba.pickup.signature.SignatureCaptureActivity"
+            android:screenOrientation="portrait" />
+        -->
+        <activity
+            android:name=".user.ba.pickup.signature.Signature_pickup"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" /> <!-- Split Screen Service -->
+        <service
+            android:name=".user.ba.split_sync.SplitSyncService"
+            android:enabled="true"
+            android:exported="true" /> <!-- change by dev exported true -->
+        <activity
+            android:name=".user.ba.split_sync.SplitSyncDialogActivity"
+            android:theme="@style/DialogTransparentCompat" />
+        <activity
+            android:name=".user.ba.day_activity.UserEndPreviousDayActivity"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".user.ba.geofencing.GeofencingActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+
+        <receiver
+            android:name=".user.ba.geofencing.GeofenceBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+
+                <!-- <action android:name="android.intent.action.BOOT_COMPLETED" /> -->
+                <action android:name=".user.ba.geofencing.ACTION_RECEIVE_GEOFENCE" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".user.ba.geofencing.UnDlyGeofenceBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+
+                <!-- <action android:name="android.intent.action.BOOT_COMPLETED" /> -->
+                <action android:name=".user.ba.geofencing.ACTION_RECEIVE_GEOFENCE" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name=".user.ba.geo.GeofenceActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".user.ba.day_activity.BaMarkAttendanceActivity"
+            android:launchMode="singleTop"
+            android:theme="@style/DialogTransparent" />
+        <activity
+            android:name=".user.ba.pickuprequest.PickupRequestActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.CustomerLocationActivity"
+            android:label="Customer Location"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.BaChangePasswordActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.DamageDocketEntryActivity"
+            android:label="@string/DamageDocketEntry"
+            android:theme="@style/AppThemeCompat" />
+        <activity android:name=".activity.StickerEnquiryActivity" />
+        <activity
+            android:name=".activity.CircularActivity"
+            android:theme="@style/Theme.AppCompat.Light" />
+        <activity
+            android:name=".activity.FreightCalculatorActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/CompatTheme" />
+        <activity
+            android:name=".activity.BkgCustomerLocationActivity"
+            android:label="Customer Location"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity android:name=".activity.BAGuidelinesSubMenuActivity" />
+        <activity android:name=".activity.BaGuidelinesShowActivity" />
+        <activity
+            android:name=".activity.VehicleLocationInMapActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBi-ycfT6jdDvW_OVn1hDNs19UkDtZ1KOs" />
+
+        <activity
+            android:name=".CustomCamera.CustomCameraActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".CustomCamera.CustomCamera2Activity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.CashChequeDepositActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.ConrFeedbackActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.UPIPaymentEnquiryActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+        <activity
+            android:name=".activity.MainMenu_VBAActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppThemeCompat" />
+    </application>
+
+</manifest>

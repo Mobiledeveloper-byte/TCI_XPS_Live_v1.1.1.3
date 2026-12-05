@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filled TCI blue button with ripple -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#40FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:endColor="#0B63A5"
+                android:startColor="#06386B" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+</ripple>

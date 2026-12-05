@@ -1,0 +1,139 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/alpha_background"
+    tools:context=".user.commons.TciExpressBranchLocator">
+
+    <TextView
+        android:id="@+id/txt_title_heading_locator"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="Branch Locator"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/txt_title_heading_locator"
+        android:layout_margin="10dp"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="50dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/card_layout_drawable"
+                android:orientation="horizontal">
+
+                <!--                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="2"
+                                    android:gravity="left"
+                                    android:text="Pin Code:"
+                                    android:textColor="@color/theme_color"
+                                    android:textSize="@dimen/text_header_size" />-->
+
+                <EditText
+                    android:id="@+id/edit_pin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_weight="8"
+                    android:padding="10dp"
+                    android:background="@drawable/etxt_shape"
+                    android:hint="Enter Pin Code"
+                    android:inputType="number"
+                    android:maxLength="6" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:text="OR"
+                android:textColor="@color/theme_color"
+                android:textSize="@dimen/text_header_size"
+                />
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="50dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/card_layout_drawable"
+                android:orientation="horizontal">
+
+                <!--                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_weight="2"
+                                    android:gravity="left"
+                                    android:text="City:"
+                                    android:layout_marginLeft="5dp"
+                                    android:textColor="@color/theme_color"
+                                    android:textSize="@dimen/text_header_size" />-->
+
+                <AutoCompleteTextView
+                    android:id="@+id/edit_city"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_weight="8"
+                    android:padding="10dp"
+                    android:background="@drawable/etxt_shape"
+                    android:hint="Enter city" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="50dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/card_layout_drawable"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_weight="4"
+                    android:gravity="left"
+                    android:text="Activity:"
+                    android:textColor="@color/theme_color"
+                    android:textSize="@dimen/text_header_size" />
+
+                <Spinner
+                    android:id="@+id/spinner_branch_activity"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_weight="6"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_branch_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="10dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_layout"
+                android:padding="10dp"
+                android:text="Locate"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical" >
+    
+<TextView
+        android:id="@+id/tvcustome_regis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="22sp"
+       android:text="@string/registration"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+     <TextView 
+       android:id="@+id/text_view_c2__line1"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:textSize="20sp"
+       android:textColor="#FFFFFF"
+       android:background="#FA5858"
+       android:layout_marginTop="110dp"
+       android:textStyle="normal|italic"
+       android:gravity="center"
+       android:text="@string/activationmsz"/>
+     
+
+     <LinearLayout 
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:orientation="horizontal"
+                 android:background="#ECF8E0"
+                 android:layout_gravity="center"
+                 android:gravity="center"
+                 android:layout_centerHorizontal="true"
+                 android:layout_marginTop="220dp">
+       <Button 
+               android:id="@+id/custok"
+               android:layout_width="100dp"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center"
+               android:gravity="center"
+               android:background="@drawable/button_layout"
+               style="?android:attr/borderlessButtonStyle"
+               android:text="@string/exit"/>
+        
+</LinearLayout>
+     
+  <include layout="@layout/footer_layout" />   
+ 
+</RelativeLayout>

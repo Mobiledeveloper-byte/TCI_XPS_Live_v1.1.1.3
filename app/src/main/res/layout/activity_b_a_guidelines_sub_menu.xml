@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.BAGuidelinesSubMenuActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tranc_head"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/textview_background"
+            android:gravity="center"
+            android:text="BA GUIDELINES"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <ListView
+            android:id="@+id/ba_guidelines_list"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_corner"
+            android:clickable="true"
+            android:divider="#2ECCFA"
+            android:dividerHeight="3dip" />
+    </LinearLayout>
+
+    <include layout="@layout/footer_menu_options_ba" />
+    <include layout="@layout/footer_layout" />
+
+</RelativeLayout>

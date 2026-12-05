@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/hiddenLayout"
+    android:layout_height="43dp"
+    android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/L_edit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".8"
+                android:hint="00"
+                android:maxLines="1"
+                android:maxLength="4"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:background="@drawable/edit_text"
+                android:padding="@dimen/margin_one"
+                android:layout_margin="1dp"/>
+
+            <EditText
+                android:id="@+id/B_edit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".8"
+                android:hint="00"
+                android:maxLines="1"
+                android:maxLength="4"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:background="@drawable/edit_text"
+                android:padding="@dimen/margin_one"
+                android:layout_margin="1dp"/>
+            <EditText
+                android:id="@+id/H_edit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".8"
+                android:hint="00"
+                android:maxLines="1"
+                android:maxLength="4"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:background="@drawable/edit_text"
+                android:padding="@dimen/margin_one"
+                android:layout_margin="1dp"/>
+            <EditText
+                android:id="@+id/no_of_pkts_edit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.1"
+                android:hint="00"
+                android:inputType="number"
+                android:maxLines="1"
+                android:maxLength="4"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:background="@drawable/edit_text"
+                android:padding="@dimen/margin_one"
+                android:layout_margin="1dp"/>
+
+            <Button
+                android:id="@+id/onDeleteItem1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight=".5"
+                android:backgroundTint="@color/red"
+                android:layout_gravity="center"
+                android:padding="5dp"
+                android:layout_marginTop="2dp"
+                android:onClick="onDeleteItem"
+                android:background="@drawable/ic_close_icon"/>
+
+
+
+
+
+
+
+</LinearLayout>

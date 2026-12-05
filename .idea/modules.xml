@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/TCI_XPS_Live_v1.1.1.3.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.iml" filepath="$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.main.iml" filepath="$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/osmMaps/TCI_XPS_Live_v1.1.1.3.osmMaps.unitTest.iml" />
+    </modules>
+  </component>
+</project>

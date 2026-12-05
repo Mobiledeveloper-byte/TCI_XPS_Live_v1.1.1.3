@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.tciexp.ba.user.ba.pickup.pickup_proposed.PickupChargesModel" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/activity_horizontal_margin"
+                android:paddingTop="@dimen/activity_horizontal_margin"
+                android:paddingRight="@dimen/margin_small_one"
+                android:paddingBottom="@dimen/activity_horizontal_margin">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/pickup_charge_title"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_freight"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:hint="@string/pickup_charge_freight"
+                            android:inputType="numberDecimal"
+                            android:text="@={model.freight}"
+                            android:textSize="@dimen/pickup_hint_txt_size"
+                            app:cursorPos="@{model.freight}" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_dktBasic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_dkt_basic"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.dktBasic}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.1">
+
+                        <EditText
+                            android:id="@+id/et_pc_fov"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_fov"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.fov}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_handling"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_handling"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.handling}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.1">
+
+                        <EditText
+                            android:id="@+id/et_pc_fodServicable"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_fod_servicable"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.fodServiceable}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_codServiacable"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_cod_servicable"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.codServiceable}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.1">
+
+                        <EditText
+                            android:id="@+id/et_pc_oda"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_oda"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.oda}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_chg_ngt_sdc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_ngt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_ngt"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.ngt}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.1">
+
+                        <EditText
+                            android:id="@+id/et_pc_sdc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_sdc"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.sdc}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_chg_dacc_chges"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_dacc_chg"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_dacc"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.dacc}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_misc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_misc"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.misc}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:id="@+id/Sub_total_wo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberDecimal"
+                            android:maxLines="1"
+                            android:text="Sub Total WO FSC :"
+                            android:textSize="@dimen/pickup_hint_txt_size"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+                    <!--                    </com.google.android.material.textfield.TextInputLayout>-->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:id="@+id/Sub_total_fsc_amount"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:inputType="numberDecimal"
+                            android:maxLines="1"
+                            android:text="@{model.subTotalWoFsc}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.5">
+
+                        <TextView
+                            android:id="@+id/tv_apply_discount"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:background="@drawable/button_layout"
+                            android:backgroundTint="@color/green"
+                            android:gravity="center"
+                            android:text="FSC %"
+                            android:textColor="@color/white"
+                            android:visibility="visible" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.5">
+
+                        <TextView
+                            android:id="@+id/et_pc_fuelSurcharge"
+                            android:layout_width="150dp"
+                            android:layout_height="match_parent"
+                            android:hint="@string/pickup_charge_fuel_surcharge"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:visibility="gone"
+                            android:text="@={model.fuelSurcharge}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.5">
+
+                        <EditText
+                            android:id="@+id/et_pc_fuelSurcharges"
+                            android:layout_width="150dp"
+                            android:layout_height="match_parent"
+                            android:hint="@string/pickup_charge_fuel_surcharge"
+                            android:inputType="numberDecimal"
+                            android:maxLength="4"
+                            android:enabled="false"
+                            android:maxLines="1"
+                            android:text="@={model.fuelSurcharge}"
+                            android:textSize="@dimen/pickup_hint_txt_size" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_weight="0.5">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="16dp"
+                            android:textStyle="bold"
+                            android:text="Fuel Surface charge : "/>
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:id="@+id/et_pc_fulrge"
+                        android:layout_width="150dp"
+                        android:layout_height="match_parent"
+                        android:hint="@string/pickup_charge_fuel_surcharge"
+                        android:inputType="numberDecimal"
+                        android:maxLength="9"
+                        android:maxLines="1"
+                        android:text="@{String.valueOf(model.subPer)}"                        android:textSize="@dimen/pickup_hint_txt_size" />
+                </LinearLayout>
+
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity=""
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/txt_pickup_charge_title_subtotal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/pickup_charge_subtotal"
+                        android:textSize="16dp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_pickup_charge_subtotal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:text="@{model.subTotal}"
+                        android:textSize="16dp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/linearRate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/txt_rate"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Rate/Kg :- "
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/ratePerKg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:text="@{model.ratePerKg}"
+                            android:textSize="16dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_igst"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:focusable="false"
+                            android:hint="@string/pickup_charge_gst"
+                            android:inputType="none"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@{model.gst}"
+                            android:textSize="17dp"
+                            android:textStyle="bold" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.1"
+                        android:gravity="start|bottom"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/txt_pickup_charge_title_grandtotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/pickup_charge_grand_total"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/txt_pickup_charge_grandtotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@{model.grandTotal}" />
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_grandTotal_receiveAmt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.9">
+
+                        <EditText
+                            android:id="@+id/et_pc_tds_amt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/pickup_charge_tds_amount"
+                            android:inputType="numberDecimal"
+                            android:maxLength="9"
+                            android:maxLines="1"
+                            android:text="@={model.tdsAmount}"
+                            android:textSize="17dp"
+                            android:textStyle="bold" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.1"
+                        android:gravity="start|bottom"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/txt_pickup_charge_title_receivedAmount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/pickup_charge_received_amt"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/txt_pickup_charge_receivedAmount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@{model.receivedAmt}" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+                <Button
+                    android:id="@+id/btn_pickup_charge_ok"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/button_layout"
+                    android:text="OK" />
+
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</layout>

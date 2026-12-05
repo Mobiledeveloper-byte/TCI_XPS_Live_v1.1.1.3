@@ -1,0 +1,35 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent" 
+    android:background="#FFFFFF">
+	<LinearLayout 
+	    android:layout_width="fill_parent"
+        android:layout_height="fill_parent" 
+        android:orientation="vertical">
+ <TextView
+        android:id="@+id/vehicle_driver_show"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:layout_margin="0dp"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:text="@string/brndet"/>
+
+ 
+ <ListView
+        android:id="@+id/listview_for_holddata101"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textStyle="bold"
+        android:divider="@null"
+        android:layout_marginTop="5dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginBottom="20dp"
+        android:dividerHeight="5.0dip"
+        android:clickable="true"/>
+ </LinearLayout>
+ <include layout="@layout/footer_layout" />
+ </RelativeLayout>

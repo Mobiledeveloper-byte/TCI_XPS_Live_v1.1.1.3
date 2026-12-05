@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+   <TextView
+        android:id="@+id/consignment_tr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+         android:background="@drawable/textview_background"
+         android:gravity="center"
+        android:layout_margin="0dp"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_centerHorizontal="true"
+        android:text="Consignment Tracking"/>
+
+    <LinearLayout
+	      android:id="@+id/line1"
+	      android:layout_width="match_parent"
+	      android:layout_height="wrap_content"
+	      android:layout_marginTop="80dp"
+	      android:orientation="vertical"
+	      android:layout_gravity="center"
+          android:gravity="center">
+
+	      <TextView
+	          android:id="@+id/consign_textview"
+	          android:layout_width="wrap_content"
+	          android:layout_height="wrap_content"
+	          android:layout_marginTop="5dp"
+	          android:text="Consignment No."
+	          android:textSize="16sp"
+	          android:textStyle="bold" />
+
+	      <EditText
+	          android:id="@+id/editText1_rahul_ba101"
+	          android:layout_width="200dp"
+	          android:layout_height="50dp"
+	          android:layout_below="@+id/consign_textview"
+	          android:layout_marginTop="5dp"
+	          android:padding="5dip"
+	          android:maxLength="12"
+	           android:background="@drawable/ba_custome_layout"
+	          android:textColor="#0404B4"
+	          android:inputType="text"
+	          android:singleLine="true" >
+           <requestFocus />
+	      </EditText>
+	       <LinearLayout 
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:orientation="horizontal"
+                
+                 android:layout_gravity="center"
+                 android:gravity="center"
+                 
+                 android:layout_marginTop="40dp">
+        <Button 
+               android:id="@+id/cons_101_rahulok"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:padding="10dp"
+               android:background="#FA8258"
+               android:layout_margin="4dp"
+               android:text="@string/submit"/>
+        <Button 
+               android:id="@+id/cons_can_rahul102"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:padding="10dp"
+               android:layout_gravity="center"
+               android:layout_margin="7dp"
+                android:background="#FA8258"
+               android:text="@string/cancel"/>
+</LinearLayout>
+</LinearLayout>
+<include layout="@layout/footer_layout" />
+
+</RelativeLayout>

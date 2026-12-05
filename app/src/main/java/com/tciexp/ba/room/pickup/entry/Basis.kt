@@ -1,0 +1,14 @@
+package com.tciexp.ba.room.pickup.entry
+
+import android.os.Parcelable
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import kotlinx.android.parcel.Parcelize
+
+@Parcelize
+@Entity(tableName = PickupConstants.TABLE_PICKUP_BASIS)
+data class Basis(val goodsId: String,
+                 val goodsName: String
+) : Parcelable {
+    @PrimaryKey(autoGenerate = true) var id: Int = 0
+}

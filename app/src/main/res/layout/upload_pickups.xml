@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/txt_pending"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="Pending Pickups"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/list_upload_pickups"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_above="@+id/rl_pending"
+        android:layout_below="@+id/txt_pending"
+        android:divider="#2ECCFA"
+        android:dividerHeight="2dip" >
+    </ListView>
+
+    <RelativeLayout
+        android:id="@+id/rl_pending"
+        android:layout_width="fill_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentBottom="true"
+        android:background="#fff" >
+
+        <TextView
+            android:id="@+id/txt_upload_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Upload ALL >"
+            android:textColor="#013ADF"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/ll_pending"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:visibility="gone"
+            android:layout_centerInParent="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal" >
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Uploading pending pickups.." />
+        </LinearLayout>
+    </RelativeLayout>
+
+</RelativeLayout>

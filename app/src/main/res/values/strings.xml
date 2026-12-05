@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+ Copyright (C) 2010 ZXing authors
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ -->
+<resources>
+
+    <string name="select_serial">Select Stickers Serial</string>
+    <string name="contents_contact">Contact info</string>
+    <string name="contents_email">Email address</string>
+    <string name="contents_location">Geographic coordinates</string>
+    <string name="contents_phone">Phone number</string>
+    <string name="contents_sms">SMS address</string>
+    <string name="contents_text">Plain text</string>
+    <string name="fotter1">(R) TCI All Rights Reserved v1.0.0.6</string>
+    <string name="msg_default_contents">Contents</string>
+    <string name="msg_default_format">Format</string>
+    <string name="msg_default_meta">Metadata</string>
+    <string name="msg_default_mms_subject">Hi</string>
+    <string name="msg_default_status">Place a barcode inside the viewfinder rectangle to scan it.</string>
+    <string name="msg_default_time">Time</string>
+    <string name="msg_default_type">Type</string>
+    <string name="scan">Scan</string>
+    <string name="srs">Series</string>
+    <string name="scan1">Bar Code</string>
+    <string name="result_address_book">Found contact info</string>
+    <string name="result_calendar">Found calendar event</string>
+    <string name="result_email_address">Found email address</string>
+    <string name="result_geo">Found geographic coordinates</string>
+    <string name="result_isbn">Found book</string>
+    <string name="result_product">Found product</string>
+    <string name="result_sms">Found SMS address</string>
+    <string name="result_tel">Found phone number</string>
+    <string name="result_text">Found plain text</string>
+    <string name="result_uri">Found URL</string>
+    <string name="result_wifi">Found WLAN Configuration</string>
+    <string name="wrnin"><u><b>WARNING</b></u></string>
+    <string name="wifi_changing_network">Changing Network</string>
+    <string name="wifi_ssid_label">Network Name</string>
+    <string name="wifi_type_label">Type</string>
+
+    <string name="barcode_image">Barcode Image</string>
+    <string name="pod_front_image">Front Image</string>
+    <string name="pod_back_image">Back Image</string>
+    <string name="smry">Delivery Summary</string>
+    <string name="app_name">TCI Express BA Vendor</string>
+    <string name="hello_world"> </string>
+    <string name="hello_world1">Registration Form</string>
+    <string name="login">Login</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="uname">BA Name</string>
+    <string name="enterBaName">Enter BA Name</string>
+    <string name="yourName">BA / Assistant Name</string>
+    <string name="enterYourName">Enter BA / Assistant Name</string>
+    <string name="existing_user">Exsting User :-</string>
+    <string name="new_user">New User :-</string>
+    <string name="uname_hint">Enter Valid User Name</string>
+    <string name="uname_hint1">Enter Valid Password</string>
+    <string name="br_hint102">Enter Valid Branch Code</string>
+    <string name="upass">User Password</string>
+    <string name="ubr">Branch Code</string>
+    <string name="mytci1"><font fgcolor="#FE9A2E">MYTCI</font></string>
+    <string name="imei">IMEI </string>
+    <string name="simno">SIM NO.</string>
+    <string name="baname">NAME</string>
+    <string name="mobile">MOBILE NO.</string>
+    <string name="bacode">BA CODE</string>
+    <string name="babranch">BRANCH CODE</string>
+    <string name="bapass">PASSWORD</string>
+    <string name="submit">SUBMIT</string>
+    <string name="clickimg">Click POD Image</string>
+    <string name="cancel">Cancel</string>
+    <string name="baconfirmpass">CONFIRM PASSWORD</string>
+    <string name="otp">OTP PASSWORD</string>
+    <string name="otp1">Please Enter 5 Digit OTP From Your Message Box</string>
+    <string name="fotter">(R) TCI EXPRESS All Rights Reserved:- V1.0.7.1</string>
+    <string name="d_sync">Data Sync</string>
+    <string name="tr_ac">Transaction</string>
+    <string name="reprt">Report</string>
+    <string name="tr_dl">Delevery</string>
+    <string name="desc"><b>Image...</b></string>
+    <string name="Right">Right</string>
+    <string name="newapk">New Version APK File Available.Please click below link to update from Play Store!</string>
+    <string name="Status_0">Status</string>
+    <string name="Date_1">Date</string>
+    <string name="Number_2">Number</string>
+    <string name="Origin_3">Origin</string>
+    <string name="Destination_4">Destination</string>
+    <string name="O_Email_5">Origin Email</string>
+    <string name="D_Email_6">Destination Email</string>
+    <string name="toll_free_7">Toll Free No</string>
+    <string name="GET_FULL_TRACKING_DETAIL_8">GET FULL TRACKING DETAIL</string>
+    <string name="count_img">0</string>
+    <string name="t_vehicle">Total Vehicle :</string>
+    <string name="upload_pending">Upload Pending Image</string>
+    <string name="total_img">Total Images :</string>
+    <string name="home">Home</string>
+    <string name="branchact">Pincode Enquiry(MBG)</string>
+
+    <string name="lft">LEFT</string>
+    <string name="rgt">RIGHT</string>
+    <string name="cln">:</string>
+    <string name="frto">Fr-To</string>
+    <string name="clnno">CLN</string>
+    <string name="cnspkg">CNS/PKG</string>
+    <string name="awtcwt">AWT/CWT</string>
+    <string name="arriv">ARRV</string>
+    <string name="divsn">Division</string>
+    <string name="addr">Address</string>
+    <string name="city">City</string>
+    <string name="pin">DLY PinCode</string>
+    <string name="act">Activity</string>
+
+    <string name="brndet">Branch Detail</string>
+    <string name="action_search"><b>Search</b></string>
+    <string-array name="br_arrays">
+        <item>Select Division</item>
+        <item>All</item>
+        <item>TCI Freight</item>
+        <item>TCI XPS</item>
+        <item>TCI SCS</item>
+        <item>TCI Global</item>
+        <item>TCI Seaways</item>
+        <item>TCI Foundation</item>
+
+    </string-array>
+
+    <string-array name="dws_name">
+        <item>DWB NO</item>
+        <item>DWB NO</item>
+        <item>DWB NO</item>
+    </string-array>
+
+
+    <string name="hint">Enter at least 4 digit</string>
+    <string name="spinner_title">All</string>
+    <string name="bradd">Type Address</string>
+    <string name="brpin">Enter Dly PinCode</string>
+    <string name="divsnrs">All Division</string>
+    <string name="cityrs">All City</string>
+    <string name="activityrs">All Activity</string>
+    <string name="searchbr">Search Branch</string>
+    <string name="map">Map</string>
+    <string name="search">SEARCH</string>
+
+    <string name="branch_name">Branch Name</string>
+    <string name="add_name">Address</string>
+    <string name="city_name">City</string>
+    <string name="statecode_name">State Code</string>
+    <string name="pincode_name">Pin Code</string>
+    <string name="telephone_no">Telephone</string>
+    <string name="mobile_no">Mobile</string>
+    <string name="email_id">Email</string>
+    <string name="activity_desk">Activity Desk</string>
+    <string name="toll_free">Toll Free No</string>
+    <string name="d_sync_dwnld">Download Delevery Data</string>
+    <string name="d_sync_upload">Upload Delevery Data</string>
+
+    <string-array name="dcno_name">
+        <item>DC NO</item>
+        <item>DC NO</item>
+        <item>DC NO</item>
+    </string-array>
+
+    <string-array name="basis">
+        <item>Select Basis</item>
+        <item>PAID</item>
+        <item>TBB</item>
+        <item>FOD</item>
+        <item>BOD</item>
+    </string-array>
+
+    <string-array name="basiss">
+        <item>Select Basis</item>
+        <item>Paid</item>
+        <item>FOD</item>
+    </string-array>
+
+    <string-array name="yes_no">
+        <item>Choose DLY</item>
+        <item>Y</item>
+        <item>N</item>
+    </string-array>
+
+    <string-array name="rahul">
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>IJK</item>
+    </string-array>
+
+    <string-array name="list_of_y_n">
+        <item>Y</item>
+        <item>N</item>
+    </string-array>
+
+    <string-array name="spinner_select_cnor_id">
+        <item>Select Cnor Id</item>
+        <item>PAN No.</item>
+        <item>Aadhaar</item>
+        <item>Voter Id</item>
+        <item>Driving License</item>
+        <item>Passport</item>
+    </string-array>
+    <string-array name="spinner_select_id_proof">
+        <item>Select ID Proof</item>
+        <item>PAN No.</item>
+        <item>Aadhaar</item>
+        <item>Voter ID</item>
+        <item>Driving License</item>
+        <item>Passport</item>
+    </string-array>
+    <array name="select_vehicle_no">
+        <item>Select Vehicle</item>
+    </array>
+    <array name="select_branch">
+        <item>Select Branch</item>
+    </array>
+    <array name="select_vehicleNo">
+        <item>Select Vehicle No</item>
+        <item>PB10CB5648</item>
+        <item>PB10CB5650</item>
+        <item>OWN Vehicle</item>
+        <item>Market Vehicle</item>
+    </array>
+    <array name="Sticker_type">
+        <!--<item>Sticker Size</item>-->
+        <item>Sticker 3*3</item>
+        <!--<item>Sticker 3*3</item>
+        <item>Sticker 3*4</item>-->
+    </array>
+
+
+    <string name="pickup_dd">DD</string>
+    <string name="pickup_checque">CHEQUE</string>
+    <string name="pickup_payment_cash">CASH</string>
+    <string name="pickup_payment_cheque">CHQ</string>
+    <string name="Y">Y</string>
+    <string name="wt">WT</string>
+    <string name="dly_rem">DLY REM</string>
+    <string name="cod_clckt1">COD</string>
+    <string name="ok">OK</string>
+    <string name="otp_resend">OTP Resend</string>
+    <string name="otp_generate">OTP Generate</string>
+    <string name="barcode">Scan BarCode</string>
+    <string name="dly_menu">Delivery Menu</string>
+    <string name="N">N</string>
+    <string name="dws">DWB No.</string>
+    <string name="dcno">DC No.</string>
+    <string name="tot_pkt_wt">Tot PKT/WT</string>
+    <string name="basis">Basis</string>
+    <string name="cnee_mobile">Cnee Mobile</string>
+    <string name="cod">COD</string>
+    <string name="pickup_payment">Payment</string>
+    <string name="pickup_frt_pay_mode">FRT PAY MODE</string>
+    <string name="dly_rs">DLY</string>
+    <string name="Tot_Frt">Tot Frt</string>
+    <string name="ba_otp">OTP</string>
+    <string name="Tot_pkt">Tot PKT</string>
+    <string name="dly_rmk">DLY Status</string>
+    <string name="pkd_dlvd">PKD DLVD</string>
+    <string name="dlvd_to">DLVD To</string>
+    <string name="mob_cust">Mobile No</string>
+    <string name="cod_clckt">COD AMT</string>
+    <string name="fod_clckt">FOD/MR AMT</string>
+    <string name="fod_clckt11">Type AMT</string>
+    <string name="fod_clckt1">RECV AMT</string>
+    <string name="cod_rs">COD Collect</string>
+    <string name="fod_rs">FOD Collect</string>
+    <string name="fod_image">POD Image</string>
+    <string name="type_mob">Type Mobile</string>
+    <string name="type_name">Delivered To Whom</string>
+    <string name="type_remarks">Type Remarks</string>
+    <string name="amt">Amount</string>
+
+    <string name="t_dwb">Total DWB</string>
+    <string name="t_stk">Total Packets</string>
+    <string name="t_cod">Total COD</string>
+    <string name="t_fod">Total FOD</string>
+    <string name="t_cod_amt">Total COD AMT</string>
+    <string name="t_fod_amt">Total MR AMT</string>
+    <string name="docket_no">DOCKET</string>
+    <string name="brcode_no">LABELS</string>
+
+    <string name="pick_up">Pick Up</string>
+    <string name="docket_o">Docket No</string>
+    <string name="brnch_nme">Branch Name</string>
+    <string name="div_code">Div Code</string>
+    <string name="pin_code">Pin Code</string>
+    <string name="dly_station">DLY Station</string>
+    <string name="cust_code">Cust Code</string>
+    <string name="charge_wt">Charge WT</string>
+    <string name="act_wt">ACT WT</string>
+    <string name="permit">Permit</string>
+
+    <string name="random">RANDOM</string>
+    <string name="series">SERIES</string>
+    <string name="from">FROM</string>
+    <string name="to">TO</string>
+    <string name="total_nos">Total Nos :</string>
+    <string name="registration">Registration</string>
+    <string name="activationmsz">Activation Message</string>
+    <string name="exit">Exit</string>
+    <string name="custcode">Customer  Code</string>
+    <string name="custName">Customer  Name</string>
+    <string name="divcoded">DivCode</string>
+
+    <string-array name="divcodearr">
+        <item>Surface</item>
+        <item>Air</item>
+    </string-array>
+
+    <string-array name="autoBranch">
+        <item>SELECT AUTO BRANCH</item>
+    </string-array>
+
+    <string-array name="MODE">
+        <item>Select Mode</item>
+        <item>Sur</item>
+        <item>Air</item>
+        <item>Rail</item>
+    </string-array>
+
+    <string-array name="MODES">
+        <item>Select Mode</item>
+        <item>Surface</item>
+        <item>Air</item>
+    </string-array>
+
+    <string-array name="packingType">
+        <item>-- Select Packing --</item>
+        <item>Cartoon Box</item>
+        <item>Wooden Box</item>
+        <item>Gunny Bag</item>
+        <item>Loose</item>
+        <item>Other</item>
+    </string-array>
+    <string name="discrip">Goods Code</string>
+    <string name="atchment">Attachment</string>
+    <string-array name="atchment_arr">
+        <item>Invoice</item>
+        <item>DLY Challan</item>
+        <item>Decepation</item>
+    </string-array>
+
+
+    <string name="save">Save</string>
+    <string name="saving_image">Saving image</string>
+    <string name="preparing_card">Preparing card</string>
+    <string name="no_storage_card">No storage card</string>
+    <string name="not_enough_space">Not enough space</string>
+
+    <!--  Bluetooth Config -->
+    <string name="title_paired_devices">Paired Devices</string>
+    <string name="title_other_devices">Other Available Devices</string>
+    <string name="button_scan">Scan for devices</string>
+    <string name="scanning">scanning for devices...</string>
+    <string name="select_device">select a device to connect</string>
+    <string name="none_paired">No devices have been paired</string>
+    <string name="none_found">No devices found</string>
+    <string name="search_printer">SEARCH PRINTER</string>
+    <string name="booking_receipt_heading">BOOKING RECEIPT</string>
+    <!-- Internet alert -->
+    <string name="api_loading">Loading..Please wait</string>
+    <string name="title_internet_connection">Network Problem</string>
+    <string name="check_internet_connection">No Internet Connection Found ! Please Check Internet Connection</string>
+
+    <!-- Toasts -->
+    <string name="toast_server_maintainance_timing">Please make sure this is not server maintainance time</string>
+
+    <!-- Pickup_menu -->
+    <string name="pickup_invoice_docket_no"> <u>Dwb No.</u> </string>
+    <string name="pickup_invoice_no"> <u>Invoice No.</u> </string>
+    <!-- Pickup Invoice Helper -->
+    <string name="pickup_multiple_invoice">No. of Invoice</string>
+    <!-- Pickup reset options -->
+    <string name="btn_reset">RESET</string>
+
+    <!-- *****************ALERTS *********** -->
+    <string name="alert_title_common">Alert!</string>
+    <string name="alert_title_invoice_value">Invalid Declared value</string>
+    <string name="alert_msg_invoice_value">Declared value cannot be empty</string>
+    <string name="alert_title_invoice_value_empty">Invalid Declared value</string>
+    <string name="alert_msg_invoice_value_empty">Declared value must be greater than 0</string>
+    <string name="alert_title_pickup_submit">Successfully Submitted</string>
+    <string name="alert_msg_pickup_submit">Docket Details Submitted Successfully. Do you want to print</string>
+    <string name="alert_title_pickup_customer_code_ok">Invalid Customer code</string>
+    <string name="alert_msg_pickup_customer_code_ok">Please enter valid Customer code</string>
+    <string name="alert_title_label_sticker_duplicate">Alert</string>
+    <string name="alert_msg_label_sticker_duplicate">Duplicate Sticker</string>
+    <string name="alert_title_total_packets">Alert</string>
+    <string name="alert_msg_total_packets">Enter valid total packets</string>
+    <string name="alert_msg_duplicate_sticker">Sticker already used</string>
+    <string name="alert_msg_server_error">No response from server..RETRY</string>
+    <string name="alert_msg_basis_zero_sync_first">Please go back to Main Menu and select Data Sync first. Make sure
+        Basis is not Empty
+    </string>
+
+    <string name="alert_msg_print_booking_slip">An error occured while printing Booking Slip.</string>
+
+    <string name="alert_title_gps">Turn On GPS</string>
+    <string name="alert_msg_gps">TCI Express wants to turn on GPS</string>
+    <string name="alert_someting_wrong">Something went wrong..Retry</string>
+
+
+    <!-- ****************** Credit policy ********************* -->
+    <string name="credit_approve">Approve</string>
+    <string name="credit_reapprove">Re Approve</string>
+    <string name="credit_request">Request</string>
+    <string name="credit_req_date">Req Date</string>
+    <string name="credit_req_remark">Remarks</string>
+    <string name="credit_btn_approve">Approve</string>
+    <string name="credit_btn_reject">Reject</string>
+    <string name="credit_btn_request">Request</string>
+    <string name="credit_req_user">Req User</string>
+    <string name="credit_req_level">Req Level</string>
+    <string name="credit_approval_days">Approval Days</string>
+    <string name="credit_remarks">
+        Sir,
+        Please approve the blocked request.
+        Thanks.
+    </string>
+    <string name="credit_cm_remarks">Enter Remarks</string>
+    <string name="credit_alert_msg">Please enter Remarks!</string>
+
+    <!-- Change Branch -->
+    <string name="cb_docket_no">Dwb No</string>
+    <string name="cb_booking">Booking</string>
+    <string name="cb_booking_date">Date</string>
+    <string name="cb_basis">Basis</string>
+    <string name="cb_delivery">Delivery</string>
+    <string name="cb_city">City</string>
+    <string name="cb_new_delivery">New Delivery</string>
+    <string name="cb_last_cln">Last Cln</string>
+    <string name="cb_actual_weight">Actual Weight</string>
+    <string name="cb_total_packets">Total Packets</string>
+
+    <!--   Pickup Alert  -->
+    <string name="alert_help_pickup_freight">GST extra Applicable</string>
+
+
+    <!--  PICKUP form -->
+    <string name="pickup_hint_cust_code">Customer code</string>
+    <string name="pickup_hint_reference_no">Pickup Reference No</string>
+    <string name="pickup_hint_Docket_No">Docket No</string>
+    <string name="pickup_hint_cnee_name">Cnee Name</string>
+    <string name="pickup_hint_cnee_Add">Cnee Address</string>
+    <string name="pickup_hint_cnee_gstin_no">Cnee GSTIN No.</string>
+    <string name="pickup_hint_supplier_name">Supplier Name</string>
+    <string name="pickup_hint_cnor_mobile">Cnor Mobile</string>
+    <string name="pickup_hint_cnee_mobile">Cnee Mobile</string>
+    <string name="pickup_hint_pincode">Pin code</string>
+    <string name="pickup_hint_dly_station">Dly Station</string>
+    <string name="pickup_hint_basis">Basis</string>
+    <string name="pickup_hint_tot_pckts">Total Pkt</string>
+    <string name="pickup_hint_actual_wt">Actual Wt(Kg)</string>
+    <string name="pickup_hint_charge_wt">Charge Wt(Kg)</string>
+    <string name="pickup_hint_goods_code">Goods code</string>
+    <string name="pickup_hint_attachment">Attachment</string>
+    <string name="pickup_hint_declared_value">Total Invoice Value</string>
+    <string name="pickup_hint_invoice_no">Invoice No</string>
+    <string name="pickup_hint_risk">Risk</string>
+    <string name="pickup_hint_cod_flag">COD</string>
+    <string name="pickup_hint_cod_amnt">COD Amt</string>
+    <string name="pickup_hint_permit">Permit</string>
+    <string name="pickup_hint_frt">Freight</string>
+    <string name="pickup_hint_tot_frt">Total Frt</string>
+
+    <!-- MENU - MSR help -->
+    <string name="msr_bkg_brn">BKG Branch</string>
+    <string name="msr_dly_brn">DLY Branch</string>
+    <string name="msr_pincode">PIN code</string>
+    <string name="msr_cgd_weight">Charged Weight</string>
+    <string name="msr_basis">Basis</string>
+    <string name="msr_tbb_flag">TBB Flag</string>
+
+    <!-- BA Data :: Performance -->
+    <string name="p_challan_date">Challan Date</string>
+    <string name="p_ba_code">BA code</string>
+    <string name="p_lorry_name">Lorry Name</string>
+    <string name="p_driver_name">Driver Name</string>
+    <string name="p_tot_dwb">Tot DWB</string>
+    <string name="p_tot_dly">Dly DWB</string>
+    <string name="p_tot_undly">Undly DWB</string>
+    <string name="p_ba_performance">BA Pct.</string>
+
+    <!-- BA Data :: Ba Details -->
+    <string name="dtl_brn">Branch</string>
+    <string name="dtl_ba_name">BA Name</string>
+    <string name="dtl_pan_no">Pan No</string>
+    <string name="dtl_city">City</string>
+    <string name="dtl_mobile">Mobile</string>
+    <string name="dtl_emial">Email</string>
+
+    <!-- User Registeration Form -->
+    <string name="rgstr_hint_pan"><font size="18">Enter PAN no</font></string>
+    <string name="rgstr_enter_your_name"><font size="18">Enter Your Name</font></string>
+    <string name="rgstr_hint_branch"><font size="18">Enter branch code</font></string>
+    <string name="rgstr_hint_mobile"><font size="18">Enter mobile no</font></string>
+    <string name="rgstr_hint_password"><font size="18">Enter password</font></string>
+    <string name="rgstr_hint_confiirm_password"><font size="18">Confirm password</font></string>
+
+    <!-- Printer connection error -->
+    <string name="printing_blutooth_error">Error connecting! Please make sure both Mobile and Printer bluetooth is on
+    OR click RESET button on top if Required</string>
+
+    <!-- Outscan Sticker scanning-->
+    <string name="outscan_menu_title">OUTSCAN (Booking)</string>
+    <string name="outscan_customer_menu_title">CUSTOMER REPORT</string>
+    <string name="outscan_vehicle_no">Vehicle No</string>
+    <string name="pickup_vehicle_no">Pickup Vehicle No</string>
+    <string name="outscan_current_scanned_sticker">Scan Sticker</string>
+    <string name="outscan_total_scanned">Total Scanned</string>
+    <string name="outscan_last_scanned">Last Scanned</string>
+    <string name="outscan_scanned_stcikers">All Scanned Stickers</string>
+    <string name="outscan_submit">Submit</string>
+    <string name="outscan_local_report">Local Report</string>
+    <string name="outscan_report">Report</string>
+    <string name="outscan_cust_report">Customer Report</string>
+    <string name="outscan_reset_ques">Are you sure that you want to reset?</string>
+    <string name="outscan_insert_fail">Sticker already scanned</string>
+
+    <!-- Pickup charges -->
+    <string name="pickup_charge_title">CHARGES</string>
+    <string name="pickup_charge_freight">Freight</string>
+    <string name="pickup_charge_fuel_surcharge">Fuel Surcharge</string>
+    <string name="pickup_charge_dkt_basic">DWB CHG</string>
+    <string name="pickup_charge_fov">FOV</string>
+    <string name="pickup_charge_handling">Handling</string>
+    <string name="pickup_charge_fod_servicable">FOD CHG</string>
+    <string name="pickup_charge_cod_servicable">COD CHG</string>
+    <string name="pickup_charge_ngt">NGT CHG</string>
+    <string name="pickup_charge_sdc">SDC CHG</string>
+    <string name="pickup_charge_dacc">DACC CHG</string>
+    <string name="pickup_charge_oda">ODA</string>
+    <string name="pickup_charge_misc">Misc</string>
+    <string name="pickup_charge_subtotal">Sub Total: </string>
+    <string name="pickup_charge_subFRT_subtotal">FRT Sub Total: </string>
+    <string name="pickup_charge_sgst">SGST</string>
+    <string name="pickup_charge_cgst">CGST</string>
+    <string name="pickup_charge_igst">IGST</string>
+    <string name="pickup_charge_gst">GST</string>
+    <string name="pickup_charge_grand_total">Total FRT: </string>
+    <string name="pickup_charge_tds_amount">TDS</string>
+    <string name="pickup_charge_received_amt">Received Amt: </string>
+
+    <!-- H2H weight updation -->
+    <string name="h2h_weight_updation_from">FROM</string>
+    <string name="h2h_weight_updation_to">TO</string>
+
+    <!-- user daily activity (start/end day) -->
+    <string name="user_start_day">Mark Attendance</string>
+    <string name="user_end_day">END DAY</string>
+    <string name="user_inital_date">DD MMM, YYYY</string>
+    <string name="user_inital_time">00:00</string>
+    <string name="user_time_start">Mark Attendance</string>
+    <string name="user_time_end">END</string>
+    <string name="user_attendance_loading">Loading..click RESET if showing loading for long time</string>
+    <string name="title_activity_geofencing">GeofencingActivity</string>
+    <string name="DamageDocketEntry">Damage Docket Entry</string>
+    <string name="attachFile">Capture Image</string>
+    <string name="docketNumber">Docket Number</string>
+    <string name="bkgBranch">Bkg Branch</string>
+    <string name="bkgDate">Bkg Date</string>
+    <string name="cust_insured">Customer Insured</string>
+    <string name="carrier_insured">Carrier Insured</string>
+    <string name="declared_value">Declared Value</string>
+    <string name="search_branch"><font size="16">Branch</font></string>
+    <string name="customerName"><font size="16">Customer Name</font></string>
+    <string name="latitude"><font size="16">Latitude</font></string>
+    <string name="longitude"><font size="16">Longitude</font></string>
+    <string name="location_address"><font size="16">Location Address</font></string>
+    <string name="customerAddress"><font size="16">Customer Address</font></string>
+
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_message">You must grant permission to access camera and external storage to run this application.</string>
+    <string name="permission_warning">All permissions are required.</string>
+
+    <string name="cash">Cash Submitted</string>
+    <string name="cheque">Cheque Amount</string>
+    <string name="rtgs">RTGS Amount</string>
+    <string name="pickup_summary">Pickup Summary</string>
+    <string name="DFSC_Discount_RPT">DFSC Discount RPT</string>
+
+    <string name="camera_error">This device doesn\'t support Camera2 API.</string>
+    <string name="utr">UTR</string>
+</resources>

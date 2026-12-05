@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:text="@string/hello_world1"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <WebView
+        android:id="@+id/web_rahul_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+    <include
+        layout="@layout/header_layout"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center_vertical"
+        android:layout_marginBottom="23dp"
+        android:layout_marginTop="45dp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/ll_regis_101"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tba_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="IMEI NO"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_imei"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:focusable="false"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0404B4">
+
+                    <requestFocus />
+                </EditText>
+
+                <TextView
+                    android:id="@+id/tba_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="SIM NO"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_sim"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:focusable="false"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0404B4">
+                    <requestFocus />
+                </EditText>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_102"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_101"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="10dp"
+                android:visibility="visible"
+                android:orientation="horizontal">
+
+                <RadioGroup
+                    android:id="@+id/radioSex_regis_101"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radioMale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="BA" />
+
+                    <RadioButton
+                        android:id="@+id/radioFemale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vendor" />
+
+                    <RadioButton
+                        android:id="@+id/register_brn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:inputType="textCapCharacters"
+                        android:text="Branch" />
+
+                </RadioGroup>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_your_name"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_102"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_your_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="@string/yourName"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/et_your_name"
+                        android:layout_width="250dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/ba_custome_layout"
+                        android:focusable="true"
+                        android:hint="@string/enterYourName"
+                        android:layout_marginRight="5dp"
+                        android:inputType="textCapCharacters"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"
+                        android:textColor="#0404B4">
+                        <requestFocus />
+                    </EditText>
+
+                    <Button
+                        android:id="@+id/bt_staff_ok"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/button_layout"
+                        android:visibility="gone"
+                        android:text="OK"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_103"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_your_name"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tba_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="PAN"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/panno101"
+                        android:layout_width="250dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/ba_custome_layout"
+                        android:focusable="true"
+                        android:hint="@string/rgstr_hint_pan"
+                        android:layout_marginRight="5dp"
+                        android:inputType="textCapCharacters"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"
+                        android:textColor="#0404B4">
+                        <requestFocus />
+                    </EditText>
+
+                    <Button
+                        android:id="@+id/bt_staff_ok"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/button_layout"
+                        android:visibility="gone"
+                        android:text="OK"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_104"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_103"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tba_5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="BRANCH CODE"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_branchcode"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/rgstr_hint_branch"
+                    android:inputType="textCapCharacters"
+                    android:imeOptions="actionNext"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:maxLength="4"
+                    android:textColor="#0404B4">
+                    <requestFocus />
+                </EditText>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_105"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_104"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tba_6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="MOBILE"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_mobile"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/rgstr_hint_mobile"
+                    android:inputType="phone"
+                    android:maxLength="10"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:imeOptions="actionNext"
+                    android:textColor="#0404B4">
+
+                    <requestFocus />
+                </EditText>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_106"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_105"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tba_7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="PASSWORD"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_pass"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/rgstr_hint_password"
+                    android:inputType="textPassword"
+                    android:imeOptions="actionNext"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0404B4">
+                    <requestFocus />
+                </EditText>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_107"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_106"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tba_8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:text="CONFIRM PASSWORD"
+                    android:textSize="18sp" />
+
+                <EditText
+                    android:id="@+id/editText1_ba_confirmpass"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/ba_custome_layout"
+                    android:hint="@string/rgstr_hint_confiirm_password"
+                    android:inputType="textPassword"
+                    android:imeOptions="actionDone"
+                    android:padding="5dip"
+                    android:singleLine="true"
+                    android:textColor="#0404B4">
+
+                    <requestFocus />
+                </EditText>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_checkshowpass"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_107"
+                android:layout_marginTop="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <CheckBox
+                    android:id="@+id/checkbox_password"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Show Password" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ll_regis_108"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ll_regis_checkshowpass"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="90dp"
+                android:gravity="center_horizontal"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/conf_1"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="@string/submit" />
+
+                <Button
+                    android:id="@+id/conf_2"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="7dp"
+                    android:background="@drawable/button_layout"
+                    android:gravity="center"
+                    android:text="@string/cancel" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/gps"
+                android:layout_below="@+id/ll_regis_108"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="7dp"
+                android:background="@drawable/button_layout"
+                android:gravity="center"
+                android:text="GPS"
+                android:visibility="invisible" />
+
+
+        </RelativeLayout>
+    </ScrollView>
+    <include     layout="@layout/footer_show_imei_sim_no"/>
+   <!-- <include layout="@layout/footer_layout" />-->
+</RelativeLayout>

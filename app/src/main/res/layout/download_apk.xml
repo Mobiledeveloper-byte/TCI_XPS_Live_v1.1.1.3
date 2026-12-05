@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF" >
+    
+    <TextView
+        android:id="@+id/titleba_download101"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"        
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginTop="0dp"
+        android:text="New Version"/>
+    <LinearLayout 
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+         android:layout_marginTop="42dp">
+    <LinearLayout
+        android:id="@+id/linr_l1_sync_download_101"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/rounded_corner">
+        
+       
+     
+      <TextView 
+               android:id="@+id/donld_101"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginLeft="2dp"
+               android:gravity="center"
+               android:textSize="20sp"
+               android:textStyle="italic"
+               android:textColor="@color/text_color_change"
+               android:padding="7dp"
+               android:layout_marginRight="2dp"
+               android:text="@string/newapk"/>
+      
+      
+</LinearLayout>
+           
+    <LinearLayout
+        android:id="@+id/sync_lba101_dwnld"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="160dp"
+        android:background="@drawable/rounded_corner">
+        
+       <TextView 
+           android:id="@+id/_dnload_102"
+           android:layout_width="fill_parent"
+           android:layout_height="50dp"
+           android:layout_marginLeft="2dp"
+           android:gravity="center"
+           android:textSize="20sp"
+           android:textColor="@color/text_color_change"
+           android:padding="7dp"
+           android:layout_marginRight="2dp"
+           android:background="@drawable/rd_cr"
+           android:text="Update New APK"/>
+      
+</LinearLayout>
+
+  </LinearLayout>
+  <include layout="@layout/footer_layout" />
+</RelativeLayout>

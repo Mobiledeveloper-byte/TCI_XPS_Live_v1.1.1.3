@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/activity_horizontal_margin">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/txt_title_dwb_no"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="DWB No"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_dwb_no"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="30"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_title_dly_brn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="Dly Brn"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_dly_brn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="20"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/txt_title_tot_frt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="Tot Frt"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_tot_frt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="30"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_title_ba_comission"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="BA Com."
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_ba_commision"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="20"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/txt_title_bkg_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="Bkg Dt"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_bkg_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="75"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/txt_title_cnor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="CNOR"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_booking_cnor"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="75"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="100">
+
+        <TextView
+            android:id="@+id/txt_title_cnee"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="25"
+            android:text="CNOR"
+            android:textColor="@color/dark"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txt_fod_booking_cnee"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="75"
+            android:textColor="@color/theme_color"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

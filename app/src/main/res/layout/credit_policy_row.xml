@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/recyclerview_margin"
+    android:layout_marginRight="@dimen/recyclerview_margin"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/card_layout_drawable"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/recyclerview_inner_margin"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="5dp"
+            android:background="@color/light_grey" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/txt_item_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginRight="5dp"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/activity_horizontal_margin"
+                android:background="@drawable/border_layout"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/img_select_unselect_item"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_credit_customer_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textStyle="bold|italic" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="100">
+
+            <TextView
+                android:id="@+id/txt_credit_region"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="29"
+                android:gravity="center"
+                android:textColor="@color/dark_sky_blue" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:background="@color/light_grey" />
+
+            <TextView
+                android:id="@+id/txt_credit_controlling"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="29"
+                android:gravity="center"
+                android:textColor="@color/dark_sky_blue" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:background="@color/light_grey" />
+
+            <TextView
+                android:id="@+id/txt_credit_branch"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="29"
+                android:gravity="center"
+                android:textColor="@color/dark_sky_blue" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="100">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="30"
+                android:text="@string/credit_req_date"
+                android:textColor="@color/grey_row_title"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/txt_credit_date"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="70"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="100">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="30"
+                android:text="BKG upto"
+                android:textColor="@color/grey_row_title"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/txt_booking_upto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="70"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="30"
+                    android:text="Appr Days"
+                    android:textColor="@color/grey_row_title"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/txt_credit_days"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="70"
+                    android:textSize="12sp"
+                    android:visibility="visible"/>
+
+                <EditText
+                    android:id="@+id/etxt_enter_credit_days"
+                    android:layout_width="15dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="70"
+                    android:maxLength="5"
+                    android:inputType="number"
+                    android:background="@drawable/etxt_shape"
+                    android:paddingLeft="5dp"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_weight="1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="30"
+                    android:text="Approval Level"
+                    android:textColor="@color/grey_row_title"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/txt_apprvl_level"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="70"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- <LinearLayout
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:weightSum="100">
+
+             <TextView
+                 android:layout_width="0dp"
+                 android:layout_height="wrap_content"
+                 android:layout_weight="30"
+                 android:text="Appr Days"
+                 android:textSize="12sp"
+                 android:textColor="@color/grey_row_title" />
+
+             <TextView
+                 android:id="@+id/txt_credit_days"
+                 android:layout_width="0dp"
+                 android:layout_height="wrap_content"
+                 android:layout_weight="70"
+                 android:textSize="12sp"
+                 />
+
+         </LinearLayout>
+
+         <LinearLayout
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:weightSum="100">
+
+             <TextView
+                 android:layout_width="0dp"
+                 android:layout_height="wrap_content"
+                 android:layout_weight="30"
+                 android:text="Approval Level"
+                 android:textSize="12sp"
+                 android:textColor="@color/grey_row_title" />
+
+             <TextView
+                 android:id="@+id/txt_apprvl_level"
+                 android:layout_width="0dp"
+                 android:layout_height="wrap_content"
+                 android:layout_weight="70"
+                 android:textSize="12sp"
+                 />
+
+         </LinearLayout>-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="100">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="30"
+                android:text="@string/credit_req_remark"
+                android:textColor="@color/grey_row_title"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/txt_credit_remarks"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="70"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etxt_cm_remarks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="70"
+            android:background="@drawable/etxt_shape"
+            android:hint="@string/credit_cm_remarks"
+            android:imeOptions="actionDone"
+            android:paddingLeft="5dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textSize="12sp" />
+
+        <!--  <LinearLayout
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:weightSum="100">
+
+              <TextView
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_marginTop="-12dp"
+                  android:layout_weight="30"
+                  android:text="@string/credit_cm_remarks"
+                  android:textSize="12sp"
+                  android:textColor="@color/grey_row_title" />
+
+              <EditText
+                  android:id="@+id/etxt_cm_remarks"
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="70"
+                  android:background="@drawable/etxt_shape"
+                  android:imeOptions="actionDone"
+                  android:paddingLeft="5dp"
+                  android:scrollHorizontally="true"
+                  android:textSize="12sp"
+                  android:singleLine="true" />
+
+              &lt;!&ndash;<TextView
+                  android:id="@+id/txt_credit_cm_remarks"
+                  android:layout_width="0dp"
+                  android:layout_height="wrap_content"
+                  android:layout_weight="70"
+                  android:text="@string/credit_remarks" />&ndash;&gt;
+
+          </LinearLayout>-->
+
+        <!--        <LinearLayout
+                    android:id="@+id/layout_select_item"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:background="@color/orange">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Select"
+                        />
+                </LinearLayout>-->
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/light_grey" />
+
+    </LinearLayout>
+</LinearLayout>

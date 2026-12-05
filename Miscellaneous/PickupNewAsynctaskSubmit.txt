@@ -1,0 +1,468 @@
+    public class AsyncTaskSticker_Submit extends
+            AsyncTask<String, String, ArrayList<String>> {
+        // String String_URL =
+        // "http://www.m.tcixps.com/Android_Mobile_Application/Service.asmx";
+        String String_URL = Util.TestURL();// Test
+        final String NAMESPACE = "http://tempuri.org/";
+        final String METHOD = MethodsConstants.METHOD_DOCKET_ENTRY_FREIGHT_MSR_TBB;
+        public Context context;
+        String resultstickersubmit[];
+        public ArrayList<String> values;
+        public String result = "", mAddress;
+        private String mLatitude, mLongitude;
+
+        public AsyncTaskSticker_Submit(Context context, double lat, double lon, String address) {
+            this.context = context;
+            this.mLatitude = String.valueOf(lat);
+            this.mLongitude = String.valueOf(lon);
+            this.mAddress = address;
+        }
+
+        @Override
+        protected void onPreExecute() {
+            super.onPreExecute();
+            // dialog = new ProgressDialog(context);
+            showProgressDialog();
+        }
+
+        protected ArrayList<String> doInBackground(String... params) {
+            try {
+                SoapSerializationEnvelope envelop = new SoapSerializationEnvelope(
+                        SoapEnvelope.VER11);
+                SoapObject request = new SoapObject(NAMESPACE, METHOD);
+
+/*                Log.d(TAG, "doInBackground:=======> " + "cust_code:: " + custcode.getText().toString()
+                                + "\n barcode:: " + barcodeedit.getText().toString()
+                                + "\n PINCODE:: " + pincode.getText().toString()
+                                + "\n CNEE mob:: " + cnee_mobile.getText().toString()
+                                + "\n dly_branch:: " + dlybranch.getText().toString()
+                                + "\n basis:: " + basis.getSelectedItemPosition() + 1
+                                + "\n topkt:: " + totpkt.getText().toString()
+                                + "\n actwgt:: " + actwt.getText().toString()
+                                + "\n charge:: " + chargewt.getText().toString()
+                                + "\n codcheck:: " + codcheck.toString()
+                                + "\n frght: " + freight.getText().toString()
+                                + "\n tofrgt:: " + totfrt.getText().toString()
+                                + "\n codCollect:: " + codcollect.getText().toString()
+                                + "\n bacode:: " + ba_code_d.toString()
+
+                                + "\n cnor:: " + mCnor.getText().toString()
+                                + "\n invoice:: " + mInvoiceValue.getText().toString()
+                                + "\n tbbFlag:: " + handlerdata.getCustTbbFlag(custdetail)
+                        //+ "\n invoiceSingle:: " + mSingleInvoiceNo.getText().toString()
+                        //+ "\n invoiceJson:: " + mRequestArr.toString()
+                );*/
+
+                /*********** Author @Navdeep Singh ***************/
+                PropertyInfo pi;
+                // NOTE::::::::: ADD BELOW PROPERTIES TO REQUEST
+                if (invJson != null && !invJson.isEmpty()) {
+                    pi = new PropertyInfo();
+                    pi.setName("inv");
+                    pi.setValue(invJson);
+                    pi.setType(String.class);
+                    request.addProperty(pi);
+                    Log.d(TAG, "doInBackground: jsonSet:: --==> " + "** EMPTY **");
+                } //else if (invJson.isEmpty()) {
+                else {
+                    if (mInvoiceSingle.isChecked()) {
+                        String invoiceNo = mSingleInvoiceNo.getText().toString();
+                        pi = new PropertyInfo();
+                        pi.setName("inv");
+
+                        if (!invoiceNo.isEmpty()) {
+                            String dwbNo = barcodeedit.getText().toString();
+
+                            JSONArray reqArray = null;
+                            try {
+                                reqArray = new JSONArray();
+                                JSONObject reqObj = new JSONObject();
+                                reqObj.put("dwb", dwbNo);
+                                reqObj.put("invoice", invoiceNo);
+                                reqArray.put(reqObj);
+
+                                pi.setValue(reqArray.toString());
+                            } catch (Exception e) {
+                                e.printStackTrace();
+                            }
+                            Log.d(TAG, "doInBackground: json --=> " + reqArray.toString());
+                        } else {
+                            pi.setValue("");
+                            Log.d(TAG, "doInBackground: " + "inv: " + " EMPTY");
+                        }
+                        pi.setType(String.class);
+                        request.addProperty(pi);
+                    } else if (mInvoiceDouble.isChecked() && mRequestArr != null) {
+                        pi = new PropertyInfo();
+                        pi.setName("inv");
+                        pi.setValue(mRequestArr.toString());
+                        pi.setType(String.class);
+                        request.addProperty(pi);
+
+                        Log.d(TAG, "doInBackground: jsonSet:: --==> " + mRequestArr.toString());
+                    } else {
+                        pi = new PropertyInfo();
+                        pi.setName("inv");
+                        pi.setValue("");
+                        pi.setType(String.class);
+                        request.addProperty(pi);
+                        Log.d(TAG, "doInBackground: jsonSet:: --==> " + "** EMPTY **");
+                    }
+                }
+
+                pi = new PropertyInfo();
+                pi.setName("cnor_mob");
+                pi.setValue(mCnor.getText().toString());
+                Log.d(TAG, "doInBackground: cnor_mob==> " + mCnor.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("inv_value");
+                pi.setValue(mInvoiceValue.getText().toString());
+                Log.d(TAG, "doInBackground: inv_value==> " + mInvoiceValue.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+
+                Log.d(TAG, "doInBackground:====> " + "M:: " + "" + pickupModel.getCnorMobile() + " \n D: " + pickupModel.getDivCode() + "\n I:: " + pickupModel.getInvoiceValue());
+                ////////////////////////////////
+
+                pi = new PropertyInfo();
+                pi.setName("branch_code");
+                pi.setValue(pickupBranch);
+                Log.d(TAG, "doInBackground: pickupBranch: " + pickupBranch);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("cust_code");
+                pi.setValue(custcode.getText().toString());
+                Log.d(TAG, "doInBackground: cust_code: " + custcode.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("docket_no");
+                Log.d(TAG, "doInBackground: docket_no: " + barcodeedit.getText().toString());
+                pi.setValue(barcodeedit.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("pincode");
+                Log.d(TAG, "doInBackground: pincode: " + pincode.getText().toString());
+                pi.setValue(pincode.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("cnee_mobile");
+                pi.setValue(cnee_mobile.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("dlybrn");
+                pi.setValue(dlybranch.getText().toString());
+
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("basis");
+                Log.d(TAG, "doInBackground: basis: " + basis.getSelectedItemPosition());
+                pi.setValue(basis.getSelectedItemPosition());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("tot_pk");
+                pi.setValue(totpkt.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("actwt");
+                pi.setValue(actwt.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("chgwt");
+                pi.setValue(chargewt.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("frt");
+                pi.setValue(freight.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("totfrt");
+                pi.setValue(totfrt.getText().toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("codyn");
+                Log.d(TAG, "doInBackground: codyn: " + codcheck);
+                pi.setValue(codcheck.toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                if (codcheck.equalsIgnoreCase("n")) {
+                    pi = new PropertyInfo();
+                    pi.setName("codamt");
+                    Log.d(TAG, "doInBackground: codamt: " + 0);
+                    pi.setValue("0");
+                    pi.setType(String.class);
+                    request.addProperty(pi);
+                } else {
+                    pi = new PropertyInfo();
+                    pi.setName("codamt");
+                    Log.d(TAG, "doInBackground: codamt: " + codcollect.getText().toString());
+                    pi.setValue(codcollect.getText().toString());
+                    pi.setType(String.class);
+                    request.addProperty(pi);
+                }
+
+                pi = new PropertyInfo();
+                pi.setName("permit");
+                Log.d(TAG, "doInBackground: permit: " + permit_Y_N);
+                pi.setValue(permit_Y_N);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("attachment");
+                Log.d(TAG, "doInBackground: attachment: " + strAttachment);
+                pi.setValue(strAttachment);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("from_ser");
+                Log.d(TAG, "doInBackground: from_ser: " + simplifiedList.get(0));
+                pi.setValue(simplifiedList.get(0));
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("aud_user");
+                Log.d(TAG, "doInBackground: aud_user: " + ba_code_d);
+                pi.setValue(ba_code_d.toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("bacode");
+                Log.d(TAG, "doInBackground: bacode: " + customSharedPreference.getString("pickupBA", ""));
+                customSharedPreference = getSharedPreferences(
+                        BA_Login.MY_PREFS_NAME, MODE_PRIVATE);
+                pi.setValue(customSharedPreference.getString("pickupBA", ""));
+                // pi.setValue(ba_code_d.toString());
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("division_code");
+                Log.d(TAG, "doInBackground: division_code: " + strDivisionCode);
+                pi.setValue(strDivisionCode);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("goods_code");
+                Log.d(TAG, "doInBackground: goods_code: " + arrayPickUuGood.get(
+                        goodscodespi.getSelectedItemPosition()).get(
+                        DBHandler_Delivery.good_id));
+                pi.setValue(arrayPickUuGood.get(
+                        goodscodespi.getSelectedItemPosition()).get(
+                        DBHandler_Delivery.good_id));
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                try {
+                    pi = new PropertyInfo();
+                    pi.setName("totalsticker");
+                    String totalSticker = simplifiedList.toString();
+                    Log.d(TAG, "doInBackground: totalsticker: " + totalSticker.substring(1, totalSticker.length() - 1));
+                    pi.setValue(totalSticker.substring(1, totalSticker.length() - 1));
+                    pi.setType(String.class);
+                } catch (Exception e) {
+                    pi = new PropertyInfo();
+                    pi.setName("totalsticker");
+                    pi.setValue("");
+                    pi.setType(String.class);
+                }
+
+                request.addProperty(pi);
+
+                // LOCATIONS fields
+
+//                    ===============================================================================
+
+          /*      GpsLocationTracker tracker = new GpsLocationTracker(PickupNewActivity.this);
+                double lat = tracker.getLatitude();
+                double lon = tracker.getLongitude();
+                String address = tracker.getUserAddress(lat, lon);*/
+
+                mAddress = (mAddress == null) ? "NA" : mAddress;
+
+                String imei = Util.getStringPreferences(PickupNewActivity.this, Util.PREFS_IMEI, "");
+
+//                SimpleDateFormat sdf = new SimpleDateFormat("dd MMM yyyy hh:mm:ss", Locale.getDefault());
+//                String datetime = sdf.format(new Date());
+
+                SimpleDateFormat sdf = new SimpleDateFormat("dd-MMM-yyyy HH:mm:ss", Locale.US);
+                String datetime = sdf.format(new Date());
+
+                pi = new PropertyInfo();
+                pi.setName("latitude");
+                pi.setValue(mLatitude);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("longitude");
+                pi.setValue(mLongitude);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("location");
+                pi.setValue(mAddress);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("imei_no");
+                pi.setValue(imei);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("loc_date");
+                pi.setValue(datetime);
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                pi = new PropertyInfo();
+                pi.setName("mobile_ba");
+                pi.setValue(customSharedPreference.getString("pickupBA", ""));
+                pi.setType(String.class);
+                request.addProperty(pi);
+
+                String tbbFlag = handlerdata.getCustTbbFlag(custdetail);
+                pi = new PropertyInfo();
+                pi.setName("tbb_flag");
+                pi.setValue(tbbFlag);
+                pi.setType(String.class);
+                request.addProperty(pi);
+//                    ===========================================================================
+
+
+                envelop.dotNet = true;
+
+                envelop.setOutputSoapObject(request);
+
+                Log.d("EResult", "" + request.toString());
+                HttpTransportSE httpTransport = new HttpTransportSE(String_URL);
+                // ArrayList<String> response=null;
+                try {
+                    httpTransport.call(NAMESPACE + METHOD, envelop);
+
+                    SoapObject resultSoap = (SoapObject) envelop.bodyIn;
+
+                    // Log.d("D:EmpLoyeCode", "" + resultSoap.toString());
+
+                    resultstickersubmit = resultSoap.getProperty(0).toString().split("\\|");
+                    Log.d(TAG, "doInBackground: resultSticker===> " + resultstickersubmit);
+
+                    //Log.d("EResult", "" + result.toString());
+
+                } catch (XmlPullParserException e) {
+                    e.printStackTrace();
+                }
+            } catch (Exception e) {
+                Log.e(TAG, "doInBackground: ===========>");
+                e.printStackTrace();
+            }
+            return values;
+
+        }
+
+        protected void onPostExecute(ArrayList<String> result1) {
+            super.onPostExecute(result1);
+            if (PickupNewActivity.this.isFinishing()) {
+                return;
+            }
+            dismissProgressDialog();
+            try {
+                if (resultstickersubmit[0].equalsIgnoreCase("SUCCESS")) {
+                    // Delete docket from local DB. to ensure "No duplicacy"
+                    handler.deletePickUpDocket(barcodeedit.getText().toString());
+                    //refreshPickupForm();
+
+                    /**
+                     *  Uncomment to Activate Printing
+                     */
+//                    docketSubmittedSuccessfully();
+
+                    docketSubmitWithoutPrint();
+                } else if (resultstickersubmit[0].equalsIgnoreCase("MSG")) {
+                    // Delete docket from local DB. to ensure "No duplicacy"
+                    handler.deletePickUpDocket(barcodeedit.getText().toString());
+
+                    AlertDialog.Builder alertDialogBuilder = new AlertDialog.Builder(
+                            context);
+                    alertDialogBuilder.setTitle("Message");
+                    alertDialogBuilder
+                            .setMessage(resultstickersubmit[1])
+                            .setCancelable(false)
+                            .setNegativeButton("OK",
+                                    new DialogInterface.OnClickListener() {
+                                        public void onClick(
+                                                DialogInterface dialog, int id) {
+                                            dialog.dismiss();
+                                            // Submit Success
+                                            /**
+                                             *  Uncomment to Activate Printing
+                                             */
+//                                            docketSubmittedSuccessfully();
+                                            docketSubmitWithoutPrint();
+                                        }
+                                    });
+                    AlertDialog alertDialog = alertDialogBuilder.create();
+                    // show it
+                    alertDialog.show();
+                } else {
+                    AlertDialog.Builder alertDialogBuilder = new AlertDialog.Builder(
+                            context);
+                    alertDialogBuilder.setTitle("Error!");
+                    alertDialogBuilder
+                            .setMessage(resultstickersubmit[1])
+                            .setCancelable(false)
+                            .setNegativeButton("OK",
+                                    new DialogInterface.OnClickListener() {
+                                        public void onClick(
+                                                DialogInterface dialog, int id) {
+                                            dialog.dismiss();
+                                        }
+                                    });
+                    AlertDialog alertDialog = alertDialogBuilder.create();
+                    // show it
+                    alertDialog.show();
+                }
+            } catch (ActivityNotFoundException e) {
+                // Chrome is probably not installed
+            } catch (Exception e) {
+                e.printStackTrace();
+                String msg = getResources().getString(R.string.alert_someting_wrong);
+                Toast.makeText(context, msg, Toast.LENGTH_SHORT).show();
+            }
+        }
+    }

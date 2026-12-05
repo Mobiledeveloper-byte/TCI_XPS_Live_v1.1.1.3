@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.VehicleLocationInMapActivity">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/textview_background"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="0dp"
+            android:text="Vehicle Last Location"/>
+        <fragment
+            android:id="@+id/map"
+            android:layout_below="@+id/heading"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context="com.tciexp.ba.activity.VehicleLocationInMapActivity" />
+
+        <LinearLayout
+            android:id="@+id/ll_drop_down_layout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:layout_below="@+id/heading"
+            android:layout_marginRight="@dimen/margin_one"
+            android:layout_marginLeft="@dimen/margin_one">
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                app:cardCornerRadius="18dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardUseCompatPadding="true">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center">
+                    <Spinner
+                        android:id="@+id/spin_branch"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight=".5"
+                        android:entries="@array/select_branch"
+                        android:layout_marginRight="@dimen/margin_small_one"
+                        android:layout_marginLeft="@dimen/margin_small_one"/>
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="@color/black"
+                        android:layout_marginTop="2dp"
+                        android:layout_marginBottom="2dp"/>
+                    <Spinner
+                        android:id="@+id/spin_vehicle"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight=".5"
+                        android:entries="@array/select_vehicle_no"
+                        android:layout_marginRight="@dimen/margin_small_one"
+                        android:layout_marginLeft="@dimen/margin_small_one"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <include layout="@layout/footer_layout" />
+</RelativeLayout>

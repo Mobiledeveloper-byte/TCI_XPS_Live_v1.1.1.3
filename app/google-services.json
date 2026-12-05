@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224904854054",
+    "project_id": "customerapp-b87a4",
+    "storage_bucket": "customerapp-b87a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224904854054:android:5de66877a523621ed2c4e7",
+        "android_client_info": {
+          "package_name": "com.tciexp.ba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9KKU0lKhpCgR8mh2a-Hu6Otqs048NZrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

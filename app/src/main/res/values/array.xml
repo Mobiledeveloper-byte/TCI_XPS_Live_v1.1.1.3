@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>  
+<resources>  
+    <string-array name="testArray">  
+       <item>Select Division</item>
+        <item>All</item>
+        <item>TCI Freight</item>
+        <item>TCI XPS</item>
+        <item>TCI SCS</item>
+        <item>TCI Global</item>
+        <item>TCI Seaways</item>
+        <item>TCI Foundation</item>
+   </string-array>
+</resources>

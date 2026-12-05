@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">210.210.3.82</domain>
+        <domain includeSubdomains="true">223.31.53.244</domain>
+        <domain includeSubdomains="true">124.7.209.84</domain>
+        <domain includeSubdomains="true">bamobileapi.tciexpress.in</domain>
+        <domain includeSubdomains="true">bamobileapi2.tciexpress.in</domain>
+        <domain includeSubdomains="true">customerapp.tciexpress.in</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

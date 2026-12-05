@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android" >
+ <item
+        android:id="@+id/mytci"
+        android:title="@string/mytci1"
+        
+        android:showAsAction="ifRoom|withText"/>
+</menu>
+
+

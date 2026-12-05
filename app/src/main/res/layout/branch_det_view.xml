@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+
+<LinearLayout 
+    android:id="@+id/linearimage_101"
+       android:layout_width="fill_parent"
+       android:layout_height="40dp"
+       android:orientation="horizontal"
+       android:layout_marginTop="5dp"
+        android:gravity="center"
+       android:layout_gravity="center_horizontal"> 
+   <ImageView
+    android:id="@+id/imagebranch_logo_detail101"
+    android:layout_width="200dp"
+    android:layout_height="40dp"
+    android:contentDescription="@string/desc"
+    android:background="@drawable/tci_splash_screen"
+   
+   android:layout_marginLeft="5dp"
+  />
+   
+</LinearLayout>
+<ScrollView 
+    android:id="@+id/ScrollView01"
+    android:layout_below="@+id/linearimage_101"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginBottom="20dp"
+    android:layout_marginTop="10dp">
+<LinearLayout
+    android:id="@+id/rahul_ll101" 
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:orientation="vertical">
+<LinearLayout 
+    android:id="@+id/ll001"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/rahul_custome_layout1">
+    <TextView
+      android:id="@+id/name001"
+      android:layout_width="130dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/branch_name"
+      android:textStyle="bold"
+      android:minLines="1"
+      android:layout_marginLeft="5dp"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+   <TextView
+        android:id="@+id/rs001"
+        android:layout_width="170dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:minLines="2"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll002"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name101"
+      android:layout_width="90dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/add_name"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:minLines="1"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+    <EditText
+        android:id="@+id/rs002"
+        android:layout_width="210dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:inputType="textMultiLine"
+        android:focusable="false"
+        android:layout_marginRight="5dp"
+        android:padding="2dip"
+        android:background="#F8E6E0"
+        android:layout_marginBottom="1dp"
+	    android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp">
+        <requestFocus />
+        </EditText>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll003"
+   
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name002"
+      android:layout_width="50dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/city_name"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+      
+    <TextView
+        android:id="@+id/rs003"
+        android:layout_width="247dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:minLines="2"
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll004"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name003"
+      android:layout_width="100dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/statecode_name"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+     />
+
+     
+    <TextView
+        android:id="@+id/rs004"
+        android:layout_width="200dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll005"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name004"
+      android:layout_width="90dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/pincode_name"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+    
+    <TextView
+        android:id="@+id/rs005"
+        android:layout_width="210dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+        android:minLines="2"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll006"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+  
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name005"
+      android:layout_width="100dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/telephone_no"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+      />
+
+     
+    <TextView
+        android:id="@+id/rs006"
+        android:layout_width="200dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+       android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll007"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+   
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name006"
+      android:layout_width="70dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/mobile_no"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+     />
+
+    <TextView
+        android:id="@+id/rs007"
+        android:layout_width="227dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+       
+        android:minLines="2"
+        android:layout_marginRight="5dp"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll008"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+  
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name007"
+      android:layout_width="70dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:text="@string/email_id"
+      android:minLines="1"
+      android:textStyle="bold"
+      android:layout_marginLeft="5dp"
+      android:layout_gravity="left" 
+      android:gravity="left"
+     />
+
+     
+    <TextView
+        android:id="@+id/rs008"
+        android:layout_width="230dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:layout_marginRight="5dp"
+       android:minLines="2"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp"/>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll009"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name008"
+      android:layout_width="120dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/activity_desk"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+      android:layout_gravity="left" 
+      android:gravity="left"
+     />
+
+    
+    <EditText
+        android:id="@+id/rs009"
+        android:layout_width="180dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:gravity="right"
+        android:inputType="textMultiLine"
+        android:layout_marginRight="5dp"
+        android:focusable="false"
+        android:minLines="2"
+        android:background="#F8E6E0"
+        android:text="@string/Right"
+        android:textColor="#000000"
+        android:textSize="19sp">
+       <requestFocus />
+        </EditText>
+</LinearLayout>
+<LinearLayout 
+    android:id="@+id/ll0010"
+	
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+   
+    android:background="@drawable/rahul_custome_layout1"
+    android:layout_marginTop="5dp">
+    <TextView
+      android:id="@+id/name009"
+      android:layout_width="110dp"
+      android:layout_height="match_parent"
+      android:textSize="20sp"
+      android:minLines="1"
+      android:text="@string/toll_free"
+      android:layout_marginLeft="5dp"
+      android:textStyle="bold"
+     android:layout_gravity="left" 
+      android:gravity="left"
+    />
+
+    <TextView
+        android:id="@+id/rs0010"
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right" 
+        android:layout_marginRight="1dp"
+        android:gravity="right"
+        android:minLines="2"
+        android:focusableInTouchMode="true"
+        android:onClick="onClick"
+        android:textColor="#A8A8A8"
+        android:clickable="true"
+        android:text="@string/Right"
+        android:textSize="19sp"/>
+</LinearLayout>
+</LinearLayout>
+</ScrollView>
+<include layout="@layout/footer_layout" />
+</RelativeLayout>

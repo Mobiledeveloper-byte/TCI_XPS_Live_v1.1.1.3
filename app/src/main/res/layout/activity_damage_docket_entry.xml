@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E7E7E7"
+    tools:context=".activity.DamageDocketEntryActivity">
+    <!--<com.google.android.material.appbar.CollapsingToolbarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">-->
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/my_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/white"
+            android:fitsSystemWindows="true"
+            app:titleTextColor="@color/black"
+            android:elevation="4dp"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"/>
+
+    <!--</com.google.android.material.appbar.CollapsingToolbarLayout>-->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/my_toolbar">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/margin_one">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:hint="@string/docketNumber"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_dwb_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:maxLength="12"
+                    android:maxLines="1"
+                    android:inputType="number"
+                    android:textColor="@color/black"
+                    android:imeOptions="actionSearch"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/bkgBranch"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_bkg_branch"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/bkgDate"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_bkg_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Dly Stn"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_dly_stn"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Charge WT"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_charge_wt"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Total Packets"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_total_packet"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Invoice Value"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_invoice_value"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Damage Packets"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_damage_packet"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:inputType="number"
+                    android:maxLines="1"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="true"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Damage Invoice Value"
+                app:boxStrokeColor="@color/colorPrimary"
+                android:layout_marginTop="@dimen/margin_small_one"
+                android:visibility="gone"
+                app:hintTextAppearance="@style/TextLabel"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_damage_invoice_value"
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:maxLines="1"
+                    android:inputType="text"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/text_size_normal"
+                    android:focusable="true"
+                    />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView
+                android:id="@+id/tv_image_file_attach"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:text="@string/attachFile"
+                android:background="@color/grey_light"
+                android:textColor="@color/black"
+                android:textSize="@dimen/text_size_normal"
+                android:gravity="center_vertical"
+                android:paddingLeft="10dp"
+                android:layout_marginTop="@dimen/margin_small_one"
+                android:drawableRight="@drawable/ic_photo_camera"/>
+
+            <ImageView
+                android:id="@+id/imagePreView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_one"/>
+
+            <Button
+                android:id="@+id/submit_damage_docket"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_two"
+                android:layout_marginLeft="@dimen/margin_two"
+                android:layout_marginRight="@dimen/margin_two"
+                android:layout_marginBottom="@dimen/margin_four"
+                android:text="@string/submit"
+                android:background="@drawable/button_layout"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/footer_layout" />
+
+</RelativeLayout>

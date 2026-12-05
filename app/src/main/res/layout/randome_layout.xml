@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    
+ 
+    
+    <LinearLayout 
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="40dp">
+        <EditText 
+        android:id="@+id/edittext_series_101_1111"
+        android:layout_width="180dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="20dp"
+        android:hint="Docket No"
+        android:background="@drawable/ba_custome_layout"
+        android:singleLine="true"
+        android:inputType="text"
+        android:focusable="true"
+       
+        android:imeOptions="actionSend" 
+        android:paddingLeft="5dp"
+        />
+    <Button
+                android:id="@+id/btn_bar_picup_1011_ok_101"
+                android:layout_width="50dp"
+                android:layout_height="30dp"
+                android:background="@drawable/brcde"
+                android:layout_gravity="center"
+                android:layout_marginRight="0dp"
+               android:layout_marginLeft="45dp"
+                android:textStyle="bold"/>
+    </LinearLayout>
+    
+      <LinearLayout 
+          android:layout_width="fill_parent"
+          android:layout_height="fill_parent"
+          android:orientation="vertical"
+          android:layout_marginTop="20dp">
+          <ListView 
+               android:id="@+id/list_docket_1001"
+               android:layout_width="fill_parent"
+               android:layout_height="wrap_content"
+               android:dividerHeight="3dip"
+               android:background="@drawable/rounded_corner"
+               android:clickable="true"/>      
+               </LinearLayout>
+
+       <include layout="@layout/footer_layout" />
+</RelativeLayout>

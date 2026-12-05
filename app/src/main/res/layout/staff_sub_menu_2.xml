@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF" >
+    
+    <LinearLayout
+        android:id="@+id/linr_stf_submenu_l3"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        
+       <TextView
+        android:id="@+id/checked_value2_102"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"        
+        android:background="@drawable/textview_background"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginTop="0dp"/>
+
+       <ListView
+           android:id="@+id/staff_sub_menu_102"
+           android:layout_width="fill_parent"
+           android:layout_height="wrap_content"
+           android:dividerHeight="3dip"
+           android:background="@drawable/rounded_corner"
+           android:clickable="true"/>
+      
+</LinearLayout>
+
+    
+   
+ 
+<include layout="@layout/footer_layout" />
+</RelativeLayout>
